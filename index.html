@@ -6,8 +6,8 @@
 
     <!-- ===== SEO PRIMARY META ===== -->
     <title>PalmiSoft - Software a la medida que impulsa tu negocio | Palmira, Colombia</title>
-    <meta name="description" content="PalmiSoft: empresa de desarrollo de software a la medida, automatización RPA y soluciones tecnológicas en Palmira, Valle del Cauca, Colombia. Java, Python, Angular, PostgreSQL, Oracle.">
-    <meta name="keywords" content="desarrollo software Palmira, software a la medida Colombia, automatización RPA, Java, Python, Angular, Spring Boot, PostgreSQL, Oracle, MySQL, Node.js, desarrollo web Palmira, PalmiSoft">
+    <meta name="description" content="PalmiSoft: desarrollo de software a la medida, software POS para negocios (miPOS), automatización RPA y chatbots en Palmira, Valle del Cauca, Colombia.">
+    <meta name="keywords" content="desarrollo software Palmira, software a la medida Colombia, software POS, punto de venta web, miPOS, automatización RPA, Java, Python, Angular, Spring Boot, PostgreSQL, Oracle, MySQL, Node.js, desarrollo web Palmira, PalmiSoft">
     <meta name="author" content="PalmiSoft">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -64,6 +64,7 @@
           "image": "https://palmisoft.com.co/img/LogoPalmiSoft.png",
           "description": "Empresa de desarrollo de software a la medida, automatización RPA y soluciones tecnológicas en Palmira, Colombia.",
           "email": "contacto@palmisoft.com.co",
+          "telephone": "+57 314 874 5722",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Palmira",
@@ -89,13 +90,14 @@
               "closes": "13:00"
             }
           ],
-          "sameAs": [
-            "https://wa.me/573000000000"
-          ],
           "priceRange": "$$",
           "currenciesAccepted": "COP",
           "paymentAccepted": "Transferencia bancaria, efectivo",
-          "areaServed": "Colombia"
+          "areaServed": "Colombia",
+          "makesOffer": {
+            "@type": "Offer",
+            "itemOffered": { "@id": "https://palmisoft.com.co/mipos.html#app" }
+          }
         },
         {
           "@type": "WebSite",
@@ -132,7 +134,8 @@
             { "@type": "ListItem", "position": 2, "name": "Automatización y RPA" },
             { "@type": "ListItem", "position": 3, "name": "Gestión de Bases de Datos" },
             { "@type": "ListItem", "position": 4, "name": "Desarrollo de Aplicaciones" },
-            { "@type": "ListItem", "position": 5, "name": "Creación de ChatBots" }
+            { "@type": "ListItem", "position": 5, "name": "Creación de ChatBots" },
+            { "@type": "ListItem", "position": 6, "name": "Software POS miPOS", "url": "https://palmisoft.com.co/mipos.html" }
           ]
         }
       ]
@@ -157,6 +160,7 @@
                         <li><a href="#inicio" class="nav-link active" data-i18n="nav.home">Inicio</a></li>
                         <li><a href="#servicios" class="nav-link" data-i18n="nav.services">Servicios</a></li>
                         <li><a href="#tecnologias" class="nav-link" data-i18n="nav.technologies">Tecnologías</a></li>
+                        <li><a href="aplicaciones.html" class="nav-link" data-i18n="nav.apps">Aplicaciones</a></li>
                         <li><a href="contacto.html" class="nav-link btn-contact" data-i18n="nav.contact">Contacto</a></li>
                     </ul>
                     <div class="lang-switcher">
@@ -433,6 +437,42 @@
         </div>
     </section>
 
+    <!-- Apps Section -->
+    <section id="aplicaciones" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="apps.section.title">Nuestras Aplicaciones</h2>
+                <p class="section-description" data-i18n="apps.section.desc">Aplicaciones desarrolladas por PalmiSoft, listas para que tu negocio empiece a usarlas hoy</p>
+            </div>
+            <div class="apps-grid">
+                <article class="app-card">
+                    <a href="mipos.html" class="app-card-logo">
+                        <img src="img/mipos/miPOS-light.png" alt="miPOS - Software POS, tu punto de venta más simple" width="598" height="182" loading="lazy">
+                    </a>
+                    <div class="app-card-body">
+                        <h3 class="app-card-category" data-i18n="apps.mipos.category">Software POS · Punto de venta web</h3>
+                        <p class="app-card-desc" data-i18n="apps.mipos.desc">Sistema de punto de venta web, sencillo y completo: dashboard de ventas, historial, inventario y versión para bares y restaurantes con manejo de mesas.</p>
+                        <p class="app-card-price"><span data-i18n="apps.card.from">Desde</span> <strong>$25.000</strong><span data-i18n="apps.card.month">/mes</span></p>
+                        <div class="app-card-actions">
+                            <a href="mipos.html" class="btn btn-primary">
+                                <span data-i18n="apps.card.details">Ver detalles</span> <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://mipos.com.co" class="btn btn-secondary" target="_blank" rel="noopener">
+                                <span data-i18n="apps.card.visit">Visitar sitio</span> <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="apps-more">
+                <a href="aplicaciones.html" class="service-card-cta">
+                    <span data-i18n="apps.section.all">Ver todas las aplicaciones</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
@@ -460,7 +500,7 @@
                     <div class="social-links">
                         <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                         <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://wa.me/3148745722" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://wa.me/573148745722" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
                     </div>
                 </div>
 
@@ -472,6 +512,7 @@
                         <li><a href="#servicios" data-i18n="footer.links.s3">Bases de Datos</a></li>
                         <li><a href="#servicios" data-i18n="footer.links.s4">Desarrollo de Aplicaciones</a></li>
                         <li><a href="chatbots.html" data-i18n="footer.links.s5">ChatBots</a></li>
+                        <li><a href="mipos.html" data-i18n="footer.links.pos">Software POS miPOS</a></li>
                     </ul>
                 </div>
 
@@ -480,6 +521,8 @@
                     <ul class="footer-links">
                         <li><a href="#acerca" data-i18n="footer.links.about">Sobre Nosotros</a></li>
                         <li><a href="#tecnologias" data-i18n="footer.links.tech">Tecnologías</a></li>
+                        <li><a href="aplicaciones.html" data-i18n="footer.links.apps">Aplicaciones</a></li>
+                        <li><a href="blog/" data-i18n="footer.links.blog">Blog</a></li>
                         <li><a href="contacto.html" data-i18n="footer.links.contact">Contacto</a></li>
                         <li><a href="privacidad.html" data-i18n="footer.links.privacy">Política de Privacidad</a></li>
                     </ul>
@@ -511,7 +554,7 @@
     </footer>
 
     <!-- WhatsApp Floating Button 
-    <a href="https://wa.me/573173184631?text=Hola%20PalmiSoft%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios."
+    <a href="https://wa.me/573148745722?text=Hola%20PalmiSoft%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios."
        class="whatsapp-btn"
        target="_blank"
        rel="noopener noreferrer"

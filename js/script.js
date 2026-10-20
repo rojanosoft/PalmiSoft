@@ -240,7 +240,7 @@ if (contactForm) {
                 from_email: email.value.trim(),
                 phone:      telefono.value.trim(),
                 company:    document.getElementById('empresa').value.trim() || 'No especificada',
-                subject:    asunto.value,
+                subject:    asunto.value + getAppInterestSubject(asunto.value),
                 message:    mensaje.value.trim(),
                 to_email:   'contacto@palmisoft.com.co'
             }).then(function () {
@@ -294,6 +294,7 @@ if (contactForm) {
             contactForm.reset();
             clearErrors();
             generateCaptcha();
+            applyAppInterest();
             contactForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
     }
@@ -390,7 +391,86 @@ function validateField(field) {
     return isValid;
 }
 
-// ============= SCROLL ANIMATIONS ============= 
+// ============= APP INTEREST (contacto.html?app=...&plan=...) =============
+// App pages link to the contact form with ?app=<key>&plan=<key>.
+// The form then preselects the subject, shows a banner and prefills the message.
+// Plan values map to i18n keys holding the plan name.
+const PALMI_APPS = {
+    mipos: {
+        name: 'miPOS',
+        plans: {
+            pos: 'mipos.plans.p1.name',
+            facturacion: 'mipos.plans.p2.name'
+        }
+    }
+};
+
+let appInterest = null;       // { name, planKey } parsed from the URL
+let appInterestMessage = '';  // last auto-filled message, to detect user edits
+
+function parseAppInterest() {
+    const has = Object.prototype.hasOwnProperty;
+    const params = new URLSearchParams(window.location.search);
+    const appKey = params.get('app');
+    if (!appKey || !has.call(PALMI_APPS, appKey)) return null;
+    const app = PALMI_APPS[appKey];
+    const planKey = params.get('plan');
+    return {
+        name: app.name,
+        planKey: planKey && has.call(app.plans, planKey) ? app.plans[planKey] : null
+    };
+}
+
+function buildAppInterestMessage() {
+    const plan = appInterest.planKey ? ' (' + _t(appInterest.planKey) + ')' : '';
+    return _t('form.interest.message').replace('{app}', appInterest.name).replace('{plan}', plan);
+}
+
+function applyAppInterest() {
+    const banner = document.getElementById('app-interest');
+    if (!appInterest || !banner) return;
+
+    document.getElementById('app-interest-name').textContent = appInterest.name;
+    const planEl = document.getElementById('app-interest-plan');
+    if (appInterest.planKey) {
+        planEl.setAttribute('data-i18n', appInterest.planKey);  // re-translated by PalmiI18n.apply()
+        planEl.textContent = _t(appInterest.planKey);
+        planEl.hidden = false;
+    }
+    banner.hidden = false;
+
+    document.getElementById('asunto').value = 'aplicacion';
+    const mensaje = document.getElementById('mensaje');
+    if (!mensaje.value.trim() || mensaje.value === appInterestMessage) {
+        appInterestMessage = buildAppInterestMessage();
+        mensaje.value = appInterestMessage;
+    }
+}
+
+// Suffix for the EmailJS subject, always in Spanish for the PalmiSoft inbox
+function getAppInterestSubject(asuntoValue) {
+    if (!appInterest || asuntoValue !== 'aplicacion') return '';
+    const planName = appInterest.planKey && window.PalmiI18n
+        ? window.PalmiI18n._get('es', appInterest.planKey)
+        : '';
+    return ': ' + appInterest.name + (planName ? ' - ' + planName : '');
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+    appInterest = parseAppInterest();
+    applyAppInterest();
+});
+
+// Translate the prefilled message on language change, unless the user edited it
+document.addEventListener('palmi:langchange', function () {
+    const mensaje = document.getElementById('mensaje');
+    if (appInterest && mensaje && mensaje.value === appInterestMessage) {
+        appInterestMessage = buildAppInterestMessage();
+        mensaje.value = appInterestMessage;
+    }
+});
+
+// ============= SCROLL ANIMATIONS =============
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -407,7 +487,7 @@ const observer = new IntersectionObserver(function(entries) {
 
 // Observe elements for scroll animations
 document.addEventListener('DOMContentLoaded', function() {
-    const animateElements = document.querySelectorAll('.service-card, .tech-category, .about-content');
+    const animateElements = document.querySelectorAll('.service-card, .tech-category, .about-content, .app-card, .pricing-card, .blog-card');
     
     animateElements.forEach(element => {
         element.style.opacity = '0';
@@ -480,4 +560,4 @@ window.addEventListener('load', function() {
 // ============= CONSOLE BRANDING ============= 
 console.log('%c🚀 PalmiSoft - Soluciones Tecnológicas', 'color: #2563eb; font-size: 20px; font-weight: bold;');
 console.log('%c¿Interesado en trabajar con nosotros?', 'color: #64748b; font-size: 14px;');
-console.log('%cContacto: contacto@palmisoft.com.co | +57 317 318 4631', 'color: #0ea5e9; font-size: 12px;');
+console.log('%cContacto: contacto@palmisoft.com.co | +57 314 874 5722', 'color: #0ea5e9; font-size: 12px;');

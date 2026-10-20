@@ -11,6 +11,7 @@ const translations = {
             home: 'Inicio',
             services: 'Servicios',
             technologies: 'Tecnologías',
+            apps: 'Aplicaciones',
             contact: 'Contacto'
         },
         hero: {
@@ -105,8 +106,11 @@ const translations = {
                 s3: 'Bases de Datos',
                 s4: 'Desarrollo de Aplicaciones',
                 s5: 'ChatBots',
+                pos: 'Software POS miPOS',
                 about: 'Sobre Nosotros',
                 tech: 'Tecnologías',
+                apps: 'Aplicaciones',
+                blog: 'Blog',
                 contact: 'Contacto',
                 privacy: 'Política de Privacidad'
             },
@@ -146,7 +150,7 @@ const translations = {
         form: {
             nombre: { label: 'Nombre completo', placeholder: 'Ej: Juan Pérez' },
             email: { label: 'Correo electrónico', placeholder: 'Ej: tu@email.com' },
-            telefono: { label: 'Teléfono', placeholder: 'Ej: +57 317 318 4631' },
+            telefono: { label: 'Teléfono', placeholder: 'Ej: +57 314 874 5722' },
             empresa: { label: 'Empresa / Organización', placeholder: 'Nombre de tu empresa (opcional)' },
             asunto: {
                 label: 'Asunto',
@@ -156,7 +160,12 @@ const translations = {
                 opt3: 'Automatización / RPA',
                 opt4: 'Soporte técnico',
                 opt5: 'Consulta general',
-                opt6: 'Otro'
+                opt6: 'Otro',
+                opt7: 'Información sobre aplicaciones'
+            },
+            interest: {
+                label: 'Aplicación de interés:',
+                message: 'Hola, me interesa la aplicación {app}{plan}. Me gustaría recibir más información.'
             },
             mensaje: { label: 'Mensaje', placeholder: 'Cuéntanos sobre tu proyecto o necesidad...' },
             privacy: {
@@ -391,6 +400,151 @@ const translations = {
                 desc: 'Conversemos sobre cómo un chatbot personalizado puede transformar la experiencia de tus clientes y mejorar la eficiencia de tu negocio',
                 btn: 'Solicitar cotización'
             }
+        },
+        blog: {
+            page: {
+                title: 'Blog',
+                subtitle: 'Guías y consejos sobre software POS y tecnología para hacer crecer tu negocio',
+                crumb: 'Blog',
+                pagetitle: 'Blog | Guías sobre software POS y tecnología - PalmiSoft'
+            },
+            readMore: 'Leer artículo',
+            minRead: 'min de lectura',
+            toc: 'Contenido',
+            related: 'Artículos relacionados',
+            langNote: '',
+            cta: {
+                title: '¿Buscas un software POS sencillo para tu negocio?',
+                desc: 'miPOS es un punto de venta 100% web con inventario, dashboard de ventas y manejo de mesas. Planes desde $25.000 al mes.',
+                btn: 'Conocer miPOS',
+                contact: 'Solicitar información'
+            }
+        },
+        apps: {
+            page: {
+                title: 'Nuestras Aplicaciones',
+                subtitle: 'Soluciones listas para usar, desarrolladas por PalmiSoft para impulsar tu negocio',
+                crumb: 'Aplicaciones',
+                pagetitle: 'Aplicaciones para Negocios | Software POS miPOS - PalmiSoft'
+            },
+            section: {
+                title: 'Nuestras Aplicaciones',
+                desc: 'Aplicaciones desarrolladas por PalmiSoft, listas para que tu negocio empiece a usarlas hoy',
+                all: 'Ver todas las aplicaciones'
+            },
+            card: {
+                details: 'Ver detalles',
+                visit: 'Visitar sitio',
+                from: 'Desde',
+                month: '/mes'
+            },
+            custom: {
+                title: '¿Necesitas una aplicación a la medida?',
+                desc: 'Si ninguna de nuestras aplicaciones se ajusta a tu negocio, desarrollamos una solución exclusiva para ti',
+                btn: 'Hablemos de tu proyecto'
+            },
+            mipos: {
+                category: 'Software POS · Punto de venta web',
+                desc: 'Sistema de punto de venta web, sencillo y completo: dashboard de ventas, historial, inventario y versión para bares y restaurantes con manejo de mesas.',
+                t1: 'Ventas',
+                t2: 'Inventario',
+                t3: 'Mesas',
+                t4: 'Facturación electrónica'
+            }
+        },
+        mipos: {
+            pagetitle: 'Software POS Web en Colombia | miPOS - PalmiSoft',
+            crumb: 'miPOS',
+            hero: {
+                title: 'Software de punto de venta (POS) 100% web para tu negocio',
+                desc: 'miPOS es un sistema POS en la nube, sencillo y completo, para tiendas, bares y restaurantes en Colombia. Vende, controla tu inventario y consulta tus ventas desde el navegador, sin instalar nada.',
+                plans: 'Ver planes',
+                visit: 'Ir a mipos.com.co'
+            },
+            features: {
+                title: 'Funciones del software POS miPOS',
+                desc: 'Herramientas sencillas para vender, controlar y crecer',
+                f1: { title: 'Fácil de usar', desc: 'Una interfaz clara y sencilla: tu equipo aprende a usarla en minutos, sin capacitaciones complicadas.' },
+                f2: { title: '100% Web', desc: 'Funciona desde el navegador en computador, tablet o celular. Nada que instalar ni actualizar.' },
+                f3: { title: 'Dashboard de Ventas', desc: 'Visualiza el comportamiento de tus ventas de un vistazo y toma mejores decisiones.' },
+                f4: { title: 'Historial de Ventas', desc: 'Consulta tus ventas anteriores cuando lo necesites, con toda la información a la mano.' },
+                f5: { title: 'Manejo de Inventario', desc: 'Controla tus productos y existencias para saber siempre qué tienes disponible.' },
+                f6: { title: 'Facturación Electrónica', desc: 'Disponible en el plan con facturación electrónica para cumplir con tus obligaciones.' }
+            },
+            versions: {
+                title: 'Elige la versión para tu negocio',
+                desc: 'miPOS se adapta al tipo de negocio que tienes',
+                v1: {
+                    title: 'POS Sencillo',
+                    desc: 'Para tiendas, minimercados y comercios que necesitan vender rápido y llevar el control de su negocio.',
+                    f1: 'Venta rápida en mostrador',
+                    f2: 'Dashboard e historial de ventas',
+                    f3: 'Control de inventario'
+                },
+                v2: {
+                    title: 'POS Bares y Restaurantes',
+                    desc: 'Para bares, restaurantes y cafeterías que atienden a sus clientes en mesas.',
+                    f1: 'Manejo de mesas',
+                    f2: 'Dashboard e historial de ventas',
+                    f3: 'Control de inventario'
+                }
+            },
+            plans: {
+                title: 'Precios del software POS miPOS',
+                desc: 'Elige el plan que mejor se adapta a tu negocio',
+                month: '/mes',
+                from: 'Desde',
+                featured: 'Recomendado',
+                cta: 'Me interesa',
+                p1: {
+                    name: 'Plan POS',
+                    desc: 'Todo lo esencial para vender y controlar tu negocio.',
+                    f1: 'Punto de venta web',
+                    f2: 'Dashboard de ventas',
+                    f3: 'Historial de ventas',
+                    f4: 'Manejo de inventario'
+                },
+                p2: {
+                    name: 'Plan POS + Facturación Electrónica',
+                    desc: 'Todo el Plan POS más facturación electrónica.',
+                    f1: 'Todo lo del Plan POS',
+                    f2: 'Facturación electrónica',
+                    extra: '+ $100.000 anuales por la implementación de la facturación electrónica'
+                },
+                note: 'Precios en pesos colombianos (COP).'
+            },
+            business: {
+                title: 'Software POS para todo tipo de negocio',
+                desc: 'Un sistema POS sencillo que se adapta a la forma en que vendes',
+                b1: { title: 'Tiendas y minimercados', desc: 'Registra ventas rápido en el mostrador y lleva el control de tus productos e inventario.' },
+                b2: { title: 'Bares', desc: 'Maneja tus mesas y lleva el registro de cada venta de la noche.' },
+                b3: { title: 'Restaurantes', desc: 'Atiende por mesas y consulta en el dashboard cómo van tus ventas del día.' },
+                b4: { title: 'Cafeterías y comidas rápidas', desc: 'Agiliza la atención con una caja sencilla que tu equipo aprende a usar en minutos.' },
+                b5: { title: 'Panaderías y pastelerías', desc: 'Vende y controla tu inventario de productos desde cualquier dispositivo.' },
+                b6: { title: 'Comercio en general', desc: 'Papelerías, misceláneas, tiendas de ropa y cualquier negocio que necesite un punto de venta.' }
+            },
+            faq: {
+                title: 'Preguntas frecuentes sobre miPOS',
+                desc: 'Resolvemos las dudas más comunes sobre nuestro software POS',
+                q1: { q: '¿Qué es un software POS?', a: 'Un software POS (del inglés Point of Sale, punto de venta) es el sistema con el que un negocio registra sus ventas, cobra a sus clientes y controla su inventario. miPOS es un software POS web desarrollado por PalmiSoft en Palmira, Colombia.' },
+                q2: { q: '¿Necesito instalar algún programa para usar miPOS?', a: 'No. miPOS funciona 100% web: solo necesitas un navegador y conexión a internet para usarlo desde un computador, una tablet o un celular.' },
+                q3: { q: '¿Cuánto cuesta miPOS?', a: 'El Plan POS cuesta $25.000 al mes. El Plan POS + Facturación Electrónica cuesta desde $35.000 al mes, más un pago anual de $100.000 por la implementación de la facturación electrónica. Los precios están en pesos colombianos (COP).' },
+                q4: { q: '¿miPOS sirve para bares y restaurantes?', a: 'Sí. miPOS tiene una versión para bares y restaurantes con manejo de mesas, además de la versión POS sencilla para tiendas y comercios.' },
+                q5: { q: '¿miPOS incluye facturación electrónica?', a: 'Sí, en el Plan POS + Facturación Electrónica. El Plan POS no incluye facturación electrónica.' },
+                q6: { q: '¿Puedo controlar el inventario y ver mis ventas?', a: 'Sí. miPOS incluye manejo de inventario, historial de ventas y un dashboard para ver el comportamiento de tus ventas.' },
+                q7: { q: '¿Cómo empiezo a usar miPOS?', a: 'Escríbenos desde el formulario de contacto o visita mipos.com.co. Te ayudamos a elegir el plan adecuado para tu negocio.' },
+                q8: { q: '¿miPOS funciona en mi ciudad?', a: 'Sí. Como miPOS es 100% web, puedes usarlo en cualquier ciudad de Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga o donde esté tu negocio. PalmiSoft tiene su sede en Palmira, Valle del Cauca.' }
+            },
+            blogSection: {
+                title: 'Aprende más sobre software POS',
+                desc: 'Guías para elegir y sacar el máximo provecho al sistema POS de tu negocio'
+            },
+            cta: {
+                title: '¿Quieres conocer miPOS?',
+                desc: 'Cuéntanos sobre tu negocio y te ayudamos a empezar a vender con miPOS',
+                btn: 'Solicitar información',
+                visit: 'Visitar mipos.com.co'
+            }
         }
     },
 
@@ -400,6 +554,7 @@ const translations = {
             home: 'Home',
             services: 'Services',
             technologies: 'Technologies',
+            apps: 'Apps',
             contact: 'Contact'
         },
         hero: {
@@ -494,8 +649,11 @@ const translations = {
                 s3: 'Databases',
                 s4: 'App Development',
                 s5: 'ChatBots',
+                pos: 'miPOS POS Software',
                 about: 'About Us',
                 tech: 'Technologies',
+                apps: 'Apps',
+                blog: 'Blog',
                 contact: 'Contact',
                 privacy: 'Privacy Policy'
             },
@@ -535,7 +693,7 @@ const translations = {
         form: {
             nombre: { label: 'Full name', placeholder: 'Ex: John Smith' },
             email: { label: 'Email address', placeholder: 'Ex: you@email.com' },
-            telefono: { label: 'Phone', placeholder: 'Ex: +57 317 318 4631' },
+            telefono: { label: 'Phone', placeholder: 'Ex: +57 314 874 5722' },
             empresa: { label: 'Company / Organization', placeholder: 'Your company name (optional)' },
             asunto: {
                 label: 'Subject',
@@ -545,7 +703,12 @@ const translations = {
                 opt3: 'Automation / RPA',
                 opt4: 'Technical support',
                 opt5: 'General inquiry',
-                opt6: 'Other'
+                opt6: 'Other',
+                opt7: 'App information'
+            },
+            interest: {
+                label: 'App of interest:',
+                message: "Hi, I'm interested in the {app} app{plan}. I'd like to receive more information."
             },
             mensaje: { label: 'Message', placeholder: 'Tell us about your project or need...' },
             privacy: {
@@ -780,6 +943,151 @@ const translations = {
                 desc: "Let's talk about how a custom chatbot can transform your customers' experience and improve your business efficiency",
                 btn: 'Request a Quote'
             }
+        },
+        blog: {
+            page: {
+                title: 'Blog',
+                subtitle: 'Guides and tips on POS software and technology to grow your business',
+                crumb: 'Blog',
+                pagetitle: 'Blog | POS software and technology guides - PalmiSoft'
+            },
+            readMore: 'Read article',
+            minRead: 'min read',
+            toc: 'Contents',
+            related: 'Related articles',
+            langNote: 'This article is available in Spanish only.',
+            cta: {
+                title: 'Looking for simple POS software for your business?',
+                desc: 'miPOS is a 100% web point of sale with inventory, sales dashboard and table management. Plans from $25.000 per month.',
+                btn: 'Discover miPOS',
+                contact: 'Request information'
+            }
+        },
+        apps: {
+            page: {
+                title: 'Our Apps',
+                subtitle: 'Ready-to-use solutions built by PalmiSoft to power your business',
+                crumb: 'Apps',
+                pagetitle: 'Business Apps | miPOS POS Software - PalmiSoft'
+            },
+            section: {
+                title: 'Our Apps',
+                desc: 'Apps built by PalmiSoft, ready for your business to start using today',
+                all: 'See all apps'
+            },
+            card: {
+                details: 'See details',
+                visit: 'Visit website',
+                from: 'From',
+                month: '/month'
+            },
+            custom: {
+                title: 'Need a Custom App?',
+                desc: "If none of our apps fits your business, we'll build an exclusive solution for you",
+                btn: "Let's talk about your project"
+            },
+            mipos: {
+                category: 'POS software · Web point of sale',
+                desc: 'A simple yet complete web point of sale: sales dashboard, history, inventory and a bar & restaurant version with table management.',
+                t1: 'Sales',
+                t2: 'Inventory',
+                t3: 'Tables',
+                t4: 'E-invoicing'
+            }
+        },
+        mipos: {
+            pagetitle: 'Web POS Software in Colombia | miPOS - PalmiSoft',
+            crumb: 'miPOS',
+            hero: {
+                title: '100% web point of sale (POS) software for your business',
+                desc: 'miPOS is a simple yet complete cloud POS system for shops, bars and restaurants in Colombia. Sell, track your inventory and check your sales from the browser, with nothing to install.',
+                plans: 'See plans',
+                visit: 'Go to mipos.com.co'
+            },
+            features: {
+                title: 'miPOS POS Software Features',
+                desc: 'Simple tools to sell, manage and grow',
+                f1: { title: 'Easy to Use', desc: 'A clean, simple interface: your team learns it in minutes, with no complicated training.' },
+                f2: { title: '100% Web', desc: 'Works in the browser on a computer, tablet or phone. Nothing to install or update.' },
+                f3: { title: 'Sales Dashboard', desc: 'See how your sales are performing at a glance and make better decisions.' },
+                f4: { title: 'Sales History', desc: 'Look up past sales whenever you need, with all the information at hand.' },
+                f5: { title: 'Inventory Management', desc: 'Keep track of your products and stock so you always know what is available.' },
+                f6: { title: 'Electronic Invoicing', desc: 'Available in the e-invoicing plan to help you meet your obligations.' }
+            },
+            versions: {
+                title: 'Choose the Version for Your Business',
+                desc: 'miPOS adapts to the kind of business you run',
+                v1: {
+                    title: 'Simple POS',
+                    desc: 'For shops, convenience stores and retailers that need to sell fast and keep their business under control.',
+                    f1: 'Fast counter sales',
+                    f2: 'Sales dashboard and history',
+                    f3: 'Inventory control'
+                },
+                v2: {
+                    title: 'Bar & Restaurant POS',
+                    desc: 'For bars, restaurants and cafés that serve their customers at tables.',
+                    f1: 'Table management',
+                    f2: 'Sales dashboard and history',
+                    f3: 'Inventory control'
+                }
+            },
+            plans: {
+                title: 'miPOS POS Software Pricing',
+                desc: 'Choose the plan that best fits your business',
+                month: '/month',
+                from: 'From',
+                featured: 'Recommended',
+                cta: "I'm interested",
+                p1: {
+                    name: 'POS Plan',
+                    desc: 'Everything you need to sell and manage your business.',
+                    f1: 'Web point of sale',
+                    f2: 'Sales dashboard',
+                    f3: 'Sales history',
+                    f4: 'Inventory management'
+                },
+                p2: {
+                    name: 'POS + E-Invoicing Plan',
+                    desc: 'The full POS Plan plus electronic invoicing.',
+                    f1: 'Everything in the POS Plan',
+                    f2: 'Electronic invoicing',
+                    extra: '+ $100.000 per year for e-invoicing setup'
+                },
+                note: 'Prices in Colombian pesos (COP).'
+            },
+            business: {
+                title: 'POS Software for Every Kind of Business',
+                desc: 'A simple POS system that adapts to the way you sell',
+                b1: { title: 'Shops & Convenience Stores', desc: 'Ring up sales fast at the counter and keep track of your products and inventory.' },
+                b2: { title: 'Bars', desc: 'Manage your tables and keep a record of every sale of the night.' },
+                b3: { title: 'Restaurants', desc: 'Serve by table and check the dashboard to see how the day\'s sales are going.' },
+                b4: { title: 'Cafés & Fast Food', desc: 'Speed up service with a simple checkout your team learns in minutes.' },
+                b5: { title: 'Bakeries & Pastry Shops', desc: 'Sell and track your product inventory from any device.' },
+                b6: { title: 'Retail in General', desc: 'Stationery stores, variety stores, clothing stores and any business that needs a point of sale.' }
+            },
+            faq: {
+                title: 'miPOS Frequently Asked Questions',
+                desc: 'Answers to the most common questions about our POS software',
+                q1: { q: 'What is POS software?', a: 'POS (Point of Sale) software is the system a business uses to record sales, charge customers and control inventory. miPOS is a web-based POS developed by PalmiSoft in Palmira, Colombia.' },
+                q2: { q: 'Do I need to install anything to use miPOS?', a: 'No. miPOS is 100% web-based: all you need is a browser and an internet connection to use it on a computer, tablet or phone.' },
+                q3: { q: 'How much does miPOS cost?', a: 'The POS Plan costs $25.000 per month. The POS + E-Invoicing Plan starts at $35.000 per month, plus a yearly payment of $100.000 for the e-invoicing setup. Prices are in Colombian pesos (COP).' },
+                q4: { q: 'Does miPOS work for bars and restaurants?', a: 'Yes. miPOS has a bar & restaurant version with table management, as well as the simple POS version for shops and retailers.' },
+                q5: { q: 'Does miPOS include electronic invoicing?', a: 'Yes, in the POS + E-Invoicing Plan. The POS Plan does not include electronic invoicing.' },
+                q6: { q: 'Can I track inventory and see my sales?', a: 'Yes. miPOS includes inventory management, sales history and a dashboard to see how your sales are performing.' },
+                q7: { q: 'How do I get started with miPOS?', a: 'Write to us through the contact form or visit mipos.com.co. We will help you choose the right plan for your business.' },
+                q8: { q: 'Does miPOS work in my city?', a: 'Yes. Since miPOS is 100% web-based, you can use it in any city in Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga or wherever your business is. PalmiSoft is based in Palmira, Valle del Cauca.' }
+            },
+            blogSection: {
+                title: 'Learn More About POS Software',
+                desc: 'Guides to choose and get the most out of your business POS system'
+            },
+            cta: {
+                title: 'Want to Get to Know miPOS?',
+                desc: "Tell us about your business and we'll help you start selling with miPOS",
+                btn: 'Request information',
+                visit: 'Visit mipos.com.co'
+            }
         }
     }
 };
@@ -801,7 +1109,10 @@ window.PalmiI18n = {
         } else {
             // First visit: default to Spanish, auto-switch to English for EN browsers.
             const browserLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase();
-            const detected = browserLang.startsWith('en') ? 'en' : 'es';
+            // Search engine crawlers report an English browser (Googlebot: 'en-US');
+            // keep them on Spanish so the Spanish content and titles get indexed.
+            const isCrawler = /bot|crawl|spider|slurp|Google-InspectionTool|facebookexternalhit|WhatsApp/i.test(navigator.userAgent);
+            const detected = !isCrawler && browserLang.startsWith('en') ? 'en' : 'es';
             // Persist the detected language so it survives page navigation.
             this.apply(detected, true);
         }
@@ -882,6 +1193,9 @@ window.PalmiI18n = {
         if (typeof generateCaptcha === 'function') {
             generateCaptcha();
         }
+
+        // Notify other scripts (e.g. contact form app-interest prefill)
+        document.dispatchEvent(new CustomEvent('palmi:langchange', { detail: { lang } }));
     },
 
     /**
