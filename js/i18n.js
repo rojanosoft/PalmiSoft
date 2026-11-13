@@ -15,6 +15,10 @@ const translations = {
             contact: 'Contacto'
         },
         hero: {
+            announce: {
+                tag: 'Nuevo',
+                text: 'Prueba miPOS, nuestro software POS, gratis durante 15 días'
+            },
             title: 'Software a la medida que impulsa tu negocio',
             subtitle: 'Transformamos ideas en soluciones tecnológicas innovadoras. Automatización, desarrollo web y aplicaciones empresariales en Palmira, Colombia.',
             cta: {
@@ -449,7 +453,9 @@ const translations = {
                 t1: 'Ventas',
                 t2: 'Inventario',
                 t3: 'Mesas',
-                t4: 'Facturación electrónica'
+                t4: 'Facturación electrónica',
+                trial: '15 días de prueba gratis',
+                trialCta: 'Solicitar'
             }
         },
         mipos: {
@@ -460,6 +466,13 @@ const translations = {
                 desc: 'miPOS es un sistema POS en la nube, sencillo y completo, para tiendas, bares y restaurantes en Colombia. Vende, controla tu inventario y consulta tus ventas desde el navegador, sin instalar nada.',
                 plans: 'Ver planes',
                 visit: 'Ir a mipos.com.co'
+            },
+            trial: {
+                badge: 'Prueba miPOS gratis durante 15 días',
+                cta: 'Solicitar prueba gratis',
+                name: 'Prueba gratuita de 15 días',
+                title: 'Pruébalo gratis durante 15 días',
+                desc: 'Antes de elegir tu plan, usa miPOS en tu negocio durante 15 días sin costo. Solicita tu prueba y te ayudamos a empezar.'
             },
             features: {
                 title: 'Funciones del software POS miPOS',
@@ -532,8 +545,9 @@ const translations = {
                 q4: { q: '¿miPOS sirve para bares y restaurantes?', a: 'Sí. miPOS tiene una versión para bares y restaurantes con manejo de mesas, además de la versión POS sencilla para tiendas y comercios.' },
                 q5: { q: '¿miPOS incluye facturación electrónica?', a: 'Sí, en el Plan POS + Facturación Electrónica. El Plan POS no incluye facturación electrónica.' },
                 q6: { q: '¿Puedo controlar el inventario y ver mis ventas?', a: 'Sí. miPOS incluye manejo de inventario, historial de ventas y un dashboard para ver el comportamiento de tus ventas.' },
-                q7: { q: '¿Cómo empiezo a usar miPOS?', a: 'Escríbenos desde el formulario de contacto o visita mipos.com.co. Te ayudamos a elegir el plan adecuado para tu negocio.' },
-                q8: { q: '¿miPOS funciona en mi ciudad?', a: 'Sí. Como miPOS es 100% web, puedes usarlo en cualquier ciudad de Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga o donde esté tu negocio. PalmiSoft tiene su sede en Palmira, Valle del Cauca.' }
+                q7: { q: '¿Cómo empiezo a usar miPOS?', a: 'Solicita tu prueba gratuita de 15 días desde el formulario de contacto o visita mipos.com.co. Te ayudamos a configurarlo y a elegir el plan adecuado para tu negocio.' },
+                q8: { q: '¿miPOS funciona en mi ciudad?', a: 'Sí. Como miPOS es 100% web, puedes usarlo en cualquier ciudad de Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga o donde esté tu negocio. PalmiSoft tiene su sede en Palmira, Valle del Cauca.' },
+                q9: { q: '¿Puedo probar miPOS gratis?', a: 'Sí. Puedes solicitar una prueba gratuita de 15 días para usar miPOS en tu negocio antes de elegir un plan. Escríbenos desde el formulario de contacto y te habilitamos la prueba.' }
             },
             blogSection: {
                 title: 'Aprende más sobre software POS',
@@ -541,7 +555,7 @@ const translations = {
             },
             cta: {
                 title: '¿Quieres conocer miPOS?',
-                desc: 'Cuéntanos sobre tu negocio y te ayudamos a empezar a vender con miPOS',
+                desc: 'Solicita tu prueba gratuita de 15 días y empieza a vender con miPOS',
                 btn: 'Solicitar información',
                 visit: 'Visitar mipos.com.co'
             }
@@ -558,6 +572,10 @@ const translations = {
             contact: 'Contact'
         },
         hero: {
+            announce: {
+                tag: 'New',
+                text: 'Try miPOS, our POS software, free for 15 days'
+            },
             title: 'Custom Software that Drives Your Business',
             subtitle: 'We transform ideas into innovative technology solutions. Automation, web development and enterprise applications in Palmira, Colombia.',
             cta: {
@@ -992,7 +1010,9 @@ const translations = {
                 t1: 'Sales',
                 t2: 'Inventory',
                 t3: 'Tables',
-                t4: 'E-invoicing'
+                t4: 'E-invoicing',
+                trial: '15-day free trial',
+                trialCta: 'Request'
             }
         },
         mipos: {
@@ -1003,6 +1023,13 @@ const translations = {
                 desc: 'miPOS is a simple yet complete cloud POS system for shops, bars and restaurants in Colombia. Sell, track your inventory and check your sales from the browser, with nothing to install.',
                 plans: 'See plans',
                 visit: 'Go to mipos.com.co'
+            },
+            trial: {
+                badge: 'Try miPOS free for 15 days',
+                cta: 'Request free trial',
+                name: '15-day free trial',
+                title: 'Try It Free for 15 Days',
+                desc: 'Before choosing your plan, use miPOS in your business for 15 days at no cost. Request your trial and we will help you get started.'
             },
             features: {
                 title: 'miPOS POS Software Features',
@@ -1075,8 +1102,9 @@ const translations = {
                 q4: { q: 'Does miPOS work for bars and restaurants?', a: 'Yes. miPOS has a bar & restaurant version with table management, as well as the simple POS version for shops and retailers.' },
                 q5: { q: 'Does miPOS include electronic invoicing?', a: 'Yes, in the POS + E-Invoicing Plan. The POS Plan does not include electronic invoicing.' },
                 q6: { q: 'Can I track inventory and see my sales?', a: 'Yes. miPOS includes inventory management, sales history and a dashboard to see how your sales are performing.' },
-                q7: { q: 'How do I get started with miPOS?', a: 'Write to us through the contact form or visit mipos.com.co. We will help you choose the right plan for your business.' },
-                q8: { q: 'Does miPOS work in my city?', a: 'Yes. Since miPOS is 100% web-based, you can use it in any city in Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga or wherever your business is. PalmiSoft is based in Palmira, Valle del Cauca.' }
+                q7: { q: 'How do I get started with miPOS?', a: 'Request your 15-day free trial through the contact form or visit mipos.com.co. We will help you set it up and choose the right plan for your business.' },
+                q8: { q: 'Does miPOS work in my city?', a: 'Yes. Since miPOS is 100% web-based, you can use it in any city in Colombia: Palmira, Cali, Bogotá, Medellín, Barranquilla, Bucaramanga or wherever your business is. PalmiSoft is based in Palmira, Valle del Cauca.' },
+                q9: { q: 'Can I try miPOS for free?', a: 'Yes. You can request a 15-day free trial to use miPOS in your business before choosing a plan. Write to us through the contact form and we will set up your trial.' }
             },
             blogSection: {
                 title: 'Learn More About POS Software',
@@ -1084,7 +1112,7 @@ const translations = {
             },
             cta: {
                 title: 'Want to Get to Know miPOS?',
-                desc: "Tell us about your business and we'll help you start selling with miPOS",
+                desc: 'Request your 15-day free trial and start selling with miPOS',
                 btn: 'Request information',
                 visit: 'Visit mipos.com.co'
             }

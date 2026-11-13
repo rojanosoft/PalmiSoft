@@ -1918,6 +1918,149 @@ a:hover {
     margin-top: var(--spacing-md);
 }
 
+/* ============= FREE TRIAL ============= */
+.trial-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.9rem;
+    margin-bottom: var(--spacing-md);
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.12);
+    color: var(--dark);
+    font-weight: 600;
+}
+
+.trial-badge i {
+    color: var(--success);
+}
+
+.trial-banner {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    max-width: 900px;
+    margin: var(--spacing-lg) auto 0;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border: 2px dashed var(--success);
+    border-radius: var(--radius-lg);
+    background: rgba(16, 185, 129, 0.08);
+}
+
+.trial-banner-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--success);
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+.trial-banner-text {
+    flex: 1;
+}
+
+.trial-banner-title {
+    font-size: 1.25rem;
+    color: var(--dark);
+    margin-bottom: 0.25rem;
+}
+
+.trial-banner-desc {
+    color: var(--gray);
+}
+
+.trial-banner .btn {
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .trial-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--spacing-md);
+    }
+
+    .trial-banner .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* App card trial note (index + aplicaciones) */
+.app-card-trial {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border: 1px dashed var(--success);
+    border-radius: var(--radius-md);
+    background: rgba(16, 185, 129, 0.08);
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: background var(--transition-fast);
+}
+
+.app-card-trial:hover {
+    background: rgba(16, 185, 129, 0.16);
+}
+
+.app-card-trial > i {
+    color: var(--success);
+}
+
+.app-card-trial-link {
+    margin-left: auto;
+    color: var(--success);
+    white-space: nowrap;
+}
+
+/* Home hero announcement pill */
+.hero-announce {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    max-width: 100%;
+    padding: 0.4rem 1rem 0.4rem 0.4rem;
+    margin-bottom: var(--spacing-md);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    font-size: 0.95rem;
+    text-decoration: none;
+    animation: fadeInUp 0.8s ease;
+    transition: background var(--transition-fast);
+}
+
+.hero-announce:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.hero-announce-tag {
+    flex-shrink: 0;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: var(--success);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+@media (max-width: 480px) {
+    .hero-announce {
+        font-size: 0.85rem;
+        text-align: left;
+        border-radius: var(--radius-lg);
+    }
+}
+
 /* ============= CONTACT APP INTEREST ============= */
 .app-interest {
     display: flex;

@@ -400,7 +400,8 @@ const PALMI_APPS = {
         name: 'miPOS',
         plans: {
             pos: 'mipos.plans.p1.name',
-            facturacion: 'mipos.plans.p2.name'
+            facturacion: 'mipos.plans.p2.name',
+            prueba: 'mipos.trial.name'
         }
     }
 };
