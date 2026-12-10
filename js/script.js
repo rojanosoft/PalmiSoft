@@ -403,6 +403,12 @@ const PALMI_APPS = {
             facturacion: 'mipos.plans.p2.name',
             prueba: 'mipos.trial.name'
         }
+    },
+    mipantalla: {
+        name: 'miPantalla',
+        plans: {
+            demo: 'mipantalla.demo.name'
+        }
     }
 };
 

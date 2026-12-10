@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="Paso 5: programa el horario y publica tu contenido">
+  <title>Paso 5: programa el horario y publica tu contenido</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient><clipPath id="c"><rect width="480" height="320" rx="28"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="480" height="320" rx="28" fill="#eff6ff"/>
+  <circle cx="400" cy="70" r="90" fill="#dbeafe"/>
+  <circle cx="60" cy="290" r="70" fill="#dbeafe"/>
+  </g>
+
+  <rect x="70" y="50" width="200" height="220" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="70" y="50" width="200" height="40" rx="16" fill="#2563eb"/><rect x="70" y="74" width="200" height="16" fill="#2563eb"/>
+  <text x="170" y="77" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Programación</text>
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#475569">
+    <text x="88" y="116">Lun – Vie</text><rect x="168" y="104" width="84" height="16" rx="8" fill="#dbeafe"/><text x="210" y="116" text-anchor="middle" fill="#1e40af" font-weight="600">7:00–18:00</text>
+    <text x="88" y="146">Sábado</text><rect x="168" y="134" width="84" height="16" rx="8" fill="#dbeafe"/><text x="210" y="146" text-anchor="middle" fill="#1e40af" font-weight="600">9:00–13:00</text>
+    <text x="88" y="176">Desde</text><text x="252" y="176" text-anchor="end" fill="#0f172a" font-weight="600">1 dic.</text>
+    <text x="88" y="206">Hasta</text><text x="252" y="206" text-anchor="end" fill="#0f172a" font-weight="600">31 dic.</text>
+  </g>
+  <rect x="88" y="226" width="164" height="30" rx="15" fill="#2563eb"/>
+  <text x="170" y="246" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Publicar ahora</text>
+  <g fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"><path d="M276 160 h30"/></g>
+  <rect x="312" y="96" width="140" height="92" rx="10" fill="#0f172a"/>
+  <rect x="320" y="104" width="124" height="76" rx="4" fill="url(#g)"/>
+  <text x="382" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">2x1</text>
+  <text x="382" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">en café y postres</text>
+  <path d="M368 188 h28 l6 12 h-40 z" fill="#334155"/>
+  <rect x="330" y="216" width="104" height="26" rx="13" fill="#10b981"/>
+  <text x="382" y="234" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">En pantalla</text>
+  <circle cx="46" cy="46" r="26" fill="#2563eb"/>
+  <text x="46" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+</svg>

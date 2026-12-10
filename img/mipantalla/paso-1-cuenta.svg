@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="Paso 1: crea tu cuenta en miPantalla">
+  <title>Paso 1: crea tu cuenta en miPantalla</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient><clipPath id="c"><rect width="480" height="320" rx="28"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="480" height="320" rx="28" fill="#eff6ff"/>
+  <circle cx="400" cy="70" r="90" fill="#dbeafe"/>
+  <circle cx="60" cy="290" r="70" fill="#dbeafe"/>
+  </g>
+
+  <rect x="140" y="40" width="200" height="250" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="240" cy="98" r="30" fill="url(#g)"/>
+  <circle cx="240" cy="90" r="11" fill="#fff"/><path d="M220 116 a20 16 0 0 1 40 0 z" fill="#fff"/>
+  <text x="240" y="152" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">Crear cuenta</text>
+  <rect x="166" y="168" width="148" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="176" y="177" width="70" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="166" y="200" width="148" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="178" y="217" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b" letter-spacing="3">••••••••</text>
+  <rect x="166" y="238" width="148" height="32" rx="16" fill="#2563eb"/>
+  <text x="240" y="259" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Registrarme</text>
+  <circle cx="352" cy="232" r="24" fill="#10b981"/><path d="M341 232 l8 8 l14 -15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="46" r="26" fill="#2563eb"/>
+  <text x="46" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+</svg>

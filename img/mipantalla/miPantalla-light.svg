@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="182" viewBox="0 0 660 182" role="img" aria-label="miPantalla - Tu publicidad, en cada pantalla">
+  <title>miPantalla</title>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800">
+    <text x="0" y="122" font-size="100" letter-spacing="-3" fill="#0f172a">mi<tspan fill="#2563eb">Pantalla</tspan></text>
+  </g>
+  <!-- Screen icon -->
+  <g transform="translate(522 30)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="6" width="92" height="64" rx="10" stroke="#0f172a" stroke-width="8"/>
+    <path d="M40 26 L64 38 L40 50 Z" fill="#2563eb" stroke="#2563eb" stroke-width="6"/>
+    <path d="M36 90 H64 M50 72 V90" stroke="#0f172a" stroke-width="8"/>
+    <path d="M106 14 q10 12 0 26 M118 6 q20 20 0 42" stroke="#0ea5e9" stroke-width="6"/>
+  </g>
+  <text x="4" y="168" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="6" fill="#0f172a">TU PUBLICIDAD, EN CADA PANTALLA</text>
+</svg>

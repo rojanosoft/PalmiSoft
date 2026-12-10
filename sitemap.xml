@@ -6,7 +6,7 @@
 
   <url>
     <loc>https://palmisoft.com.co/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -34,7 +34,7 @@
 
   <url>
     <loc>https://palmisoft.com.co/aplicaciones.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -42,6 +42,13 @@
   <url>
     <loc>https://palmisoft.com.co/mipos.html</loc>
     <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://palmisoft.com.co/mipantalla.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>

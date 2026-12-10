@@ -111,6 +111,7 @@ const translations = {
                 s4: 'Desarrollo de Aplicaciones',
                 s5: 'ChatBots',
                 pos: 'Software POS miPOS',
+                screens: 'Pantallas publicitarias miPantalla',
                 about: 'Sobre Nosotros',
                 tech: 'Tecnologías',
                 apps: 'Aplicaciones',
@@ -429,7 +430,7 @@ const translations = {
                 title: 'Nuestras Aplicaciones',
                 subtitle: 'Soluciones listas para usar, desarrolladas por PalmiSoft para impulsar tu negocio',
                 crumb: 'Aplicaciones',
-                pagetitle: 'Aplicaciones para Negocios | Software POS miPOS - PalmiSoft'
+                pagetitle: 'Aplicaciones para Negocios | miPOS y miPantalla - PalmiSoft'
             },
             section: {
                 title: 'Nuestras Aplicaciones',
@@ -456,6 +457,16 @@ const translations = {
                 t4: 'Facturación electrónica',
                 trial: '15 días de prueba gratis',
                 trialCta: 'Solicitar'
+            },
+            mipantalla: {
+                category: 'Pantallas publicitarias · Señalización digital',
+                desc: 'Gestiona desde la nube la publicidad de tus televisores: sube imágenes o videos, vincula tu Android TV o TV stick, programa horarios y publica.',
+                t1: 'Imágenes y videos',
+                t2: 'Android TV',
+                t3: 'Programación',
+                t4: 'Varias pantallas',
+                price: 'Planes a tu medida',
+                demo: 'Demostración sin compromiso'
             }
         },
         mipos: {
@@ -558,6 +569,91 @@ const translations = {
                 desc: 'Solicita tu prueba gratuita de 15 días y empieza a vender con miPOS',
                 btn: 'Solicitar información',
                 visit: 'Visitar mipos.com.co'
+            }
+        },
+        mipantalla: {
+            pagetitle: 'Software para Pantallas Publicitarias | miPantalla - PalmiSoft',
+            crumb: 'miPantalla',
+            hero: {
+                title: 'Software para gestionar las pantallas publicitarias de tu negocio',
+                desc: 'Con miPantalla conviertes cualquier televisor con Android TV en una pantalla publicitaria. Sube tus imágenes y videos, programa cuándo se muestran y publícalos desde la nube, sin cables ni memorias USB.',
+                badge: 'Funciona con Smart TV Android y TV stick',
+                how: 'Ver cómo funciona'
+            },
+            demo: {
+                cta: 'Solicitar demostración',
+                name: 'Demostración'
+            },
+            steps: {
+                title: 'Cómo funciona miPantalla',
+                desc: 'Tu pantalla publicitaria lista en 5 pasos sencillos',
+                label1: 'Paso 1',
+                label2: 'Paso 2',
+                label3: 'Paso 3',
+                label4: 'Paso 4',
+                label5: 'Paso 5',
+                s1: { title: 'Crea tu cuenta', desc: 'Regístrate en miPantalla y entra a tu panel de administración desde el navegador de tu computador o celular.' },
+                s2: { title: 'Configura tu imagen o video', desc: 'Sube tus promociones, menús o anuncios y define cuánto tiempo se muestra cada uno.' },
+                s3: { title: 'Instala la app en tu Android TV', desc: 'Instala la app miPantalla en tu Smart TV con Android TV o en un TV stick conectado al puerto HDMI de cualquier televisor.' },
+                s4: { title: 'Vincula el dispositivo', desc: 'Abre la app en el televisor y escribe en tu panel el código que aparece en pantalla. Listo: el televisor queda vinculado a tu cuenta.' },
+                s5: { title: 'Programa y publica', desc: 'Elige qué se muestra en cada pantalla, en qué días y horarios, y publícalo. Los cambios llegan al televisor sin que tengas que tocarlo.' }
+            },
+            sample: {
+                title: 'Así se ve tu publicidad en pantalla',
+                desc: 'Un ejemplo de lista de reproducción: tus contenidos rotan solos en el televisor',
+                s1: { kicker: 'Promoción del día', text: 'en café y postres' },
+                s2: { kicker: 'Menú del día', text: 'Sopa, plato fuerte y jugo natural' },
+                s3: { kicker: 'Nuevo horario', big: '7 a. m. – 9 p. m.', text: 'De lunes a sábado' },
+                screen: 'Pantalla Caja',
+                online: 'En línea · Lunes a viernes, 7:00 a 18:00',
+                p1: 'Promoción 2x1 · Imagen · 10 s',
+                p2: 'Menú del día · Video · 10 s',
+                p3: 'Nuevo horario · Imagen · 10 s',
+                note: 'Cambia el orden, la duración o el horario desde tu panel y la pantalla se actualiza sola.'
+            },
+            features: {
+                title: 'Funciones de miPantalla',
+                desc: 'Todo lo que necesitas para manejar tus pantallas publicitarias',
+                f1: { title: 'Gestión desde la nube', desc: 'Administra tus pantallas desde el navegador, estés en el negocio o fuera de él.' },
+                f2: { title: 'Imágenes y videos', desc: 'Muestra promociones, menús, catálogos o videos de tu marca en tus televisores.' },
+                f3: { title: 'Programación por horarios', desc: 'Define qué se muestra cada día y a qué hora: desayunos en la mañana, almuerzos al mediodía.' },
+                f4: { title: 'Varias pantallas, una cuenta', desc: 'Gestiona una o varias pantallas, cada una con su propio contenido y horario.' },
+                f5: { title: 'Vinculación con código', desc: 'Conecta un televisor a tu cuenta en segundos con un código, sin configuraciones técnicas.' },
+                f6: { title: 'Cambios sin tocar el televisor', desc: 'Actualiza un precio o una promoción desde tu panel y publícalo en tus pantallas, sin memorias USB.' }
+            },
+            req: {
+                title: '¿Qué necesitas para empezar?',
+                desc: 'Equipos que seguramente ya tienes o consigues fácilmente',
+                r1: { title: 'Un televisor con Android TV', desc: 'Un Smart TV con Android TV o Google TV. Si tu televisor no es Android, conecta un TV stick con Android al puerto HDMI.' },
+                r2: { title: 'Conexión a internet', desc: 'Wifi o cable de red en el lugar donde está la pantalla, para recibir tus contenidos.' },
+                r3: { title: 'Tu cuenta miPantalla', desc: 'Y tus imágenes o videos. Si no tienes contenido, te orientamos para crearlo.' }
+            },
+            business: {
+                title: 'Pantallas publicitarias para todo tipo de negocio',
+                desc: 'Donde haya un televisor y clientes mirando, miPantalla trabaja por ti',
+                b1: { title: 'Restaurantes y cafeterías', desc: 'Menú digital, platos del día y combos que cambian según la hora.' },
+                b2: { title: 'Tiendas y supermercados', desc: 'Ofertas, productos nuevos y promociones cerca de la caja.' },
+                b3: { title: 'Farmacias y droguerías', desc: 'Campañas de temporada, servicios y productos destacados.' },
+                b4: { title: 'Gimnasios', desc: 'Horarios de clases, planes y mensajes para tus usuarios.' },
+                b5: { title: 'Clínicas y salas de espera', desc: 'Información útil y servicios mientras tus pacientes esperan.' },
+                b6: { title: 'Centros comerciales y oficinas', desc: 'Anuncios, comunicados internos y publicidad de terceros.' }
+            },
+            faq: {
+                title: 'Preguntas frecuentes sobre miPantalla',
+                desc: 'Resolvemos las dudas más comunes sobre nuestras pantallas publicitarias',
+                q1: { q: '¿Qué es miPantalla?', a: 'miPantalla es un software de señalización digital (digital signage) desarrollado por PalmiSoft en Palmira, Colombia. Te permite gestionar desde la nube el contenido que se muestra en las pantallas publicitarias de tu negocio.' },
+                q2: { q: '¿Qué televisor necesito para usar miPantalla?', a: 'Un Smart TV con Android TV o Google TV. Si tu televisor no es Android, puedes conectar un TV stick con Android al puerto HDMI e instalar ahí la app miPantalla.' },
+                q3: { q: '¿Qué contenido puedo mostrar en mis pantallas?', a: 'Imágenes y videos: promociones, menús, catálogos de productos, avisos para tus clientes o videos de tu marca.' },
+                q4: { q: '¿Puedo manejar varias pantallas con una sola cuenta?', a: 'Sí. Desde tu panel puedes vincular varias pantallas y asignarle a cada una su propio contenido y horario.' },
+                q5: { q: '¿Puedo programar qué se muestra según el día y la hora?', a: 'Sí. Defines los días y horarios en que se muestra cada contenido, por ejemplo el menú de desayunos en la mañana y el de almuerzos al mediodía.' },
+                q6: { q: '¿Cómo vinculo un televisor a mi cuenta?', a: 'Abre la app miPantalla en el televisor: aparece un código de vinculación. Escríbelo en tu panel y la pantalla queda conectada a tu cuenta, sin cables ni configuraciones técnicas.' },
+                q7: { q: '¿Cuánto cuesta miPantalla?', a: 'Escríbenos desde el formulario de contacto y te compartimos los planes disponibles según la cantidad de pantallas de tu negocio. También puedes solicitar una demostración sin compromiso.' },
+                q8: { q: '¿miPantalla funciona en mi ciudad?', a: 'Sí. miPantalla se gestiona desde la nube, así que funciona en cualquier ciudad de Colombia donde tu pantalla tenga conexión a internet: Palmira, Cali, Bogotá, Medellín, Barranquilla o donde esté tu negocio.' }
+            },
+            cta: {
+                title: '¿Listo para encender tu publicidad?',
+                desc: 'Solicita una demostración de miPantalla y te ayudamos a configurar tu primera pantalla',
+                btn: 'Solicitar información'
             }
         }
     },
@@ -668,6 +764,7 @@ const translations = {
                 s4: 'App Development',
                 s5: 'ChatBots',
                 pos: 'miPOS POS Software',
+                screens: 'miPantalla Advertising Screens',
                 about: 'About Us',
                 tech: 'Technologies',
                 apps: 'Apps',
@@ -986,7 +1083,7 @@ const translations = {
                 title: 'Our Apps',
                 subtitle: 'Ready-to-use solutions built by PalmiSoft to power your business',
                 crumb: 'Apps',
-                pagetitle: 'Business Apps | miPOS POS Software - PalmiSoft'
+                pagetitle: 'Business Apps | miPOS and miPantalla - PalmiSoft'
             },
             section: {
                 title: 'Our Apps',
@@ -1013,6 +1110,16 @@ const translations = {
                 t4: 'E-invoicing',
                 trial: '15-day free trial',
                 trialCta: 'Request'
+            },
+            mipantalla: {
+                category: 'Advertising screens · Digital signage',
+                desc: 'Manage the ads on your TVs from the cloud: upload images or videos, pair your Android TV or TV stick, schedule and publish.',
+                t1: 'Images & videos',
+                t2: 'Android TV',
+                t3: 'Scheduling',
+                t4: 'Multiple screens',
+                price: 'Plans that fit you',
+                demo: 'No-commitment demo'
             }
         },
         mipos: {
@@ -1115,6 +1222,91 @@ const translations = {
                 desc: 'Request your 15-day free trial and start selling with miPOS',
                 btn: 'Request information',
                 visit: 'Visit mipos.com.co'
+            }
+        },
+        mipantalla: {
+            pagetitle: 'Advertising Screen Software | miPantalla - PalmiSoft',
+            crumb: 'miPantalla',
+            hero: {
+                title: "Software to manage your business's advertising screens",
+                desc: 'miPantalla turns any Android TV into an advertising screen. Upload your images and videos, schedule when they play and publish them from the cloud, with no cables or USB drives.',
+                badge: 'Works with Android Smart TVs and TV sticks',
+                how: 'See how it works'
+            },
+            demo: {
+                cta: 'Request a demo',
+                name: 'Demo'
+            },
+            steps: {
+                title: 'How miPantalla Works',
+                desc: 'Your advertising screen ready in 5 simple steps',
+                label1: 'Step 1',
+                label2: 'Step 2',
+                label3: 'Step 3',
+                label4: 'Step 4',
+                label5: 'Step 5',
+                s1: { title: 'Create your account', desc: 'Sign up for miPantalla and open your admin panel from the browser on your computer or phone.' },
+                s2: { title: 'Set up your image or video', desc: 'Upload your promotions, menus or ads and choose how long each one is shown.' },
+                s3: { title: 'Install the app on your Android TV', desc: 'Install the miPantalla app on your Android TV Smart TV or on a TV stick plugged into the HDMI port of any TV.' },
+                s4: { title: 'Pair the device', desc: 'Open the app on the TV and type the code it shows into your panel. Done: the TV is paired with your account.' },
+                s5: { title: 'Schedule and publish', desc: 'Choose what plays on each screen, on which days and at what times, and publish it. Changes reach the TV without you touching it.' }
+            },
+            sample: {
+                title: 'This Is How Your Ads Look on Screen',
+                desc: 'A sample playlist: your content rotates on the TV by itself',
+                s1: { kicker: 'Deal of the day', text: 'on coffee and desserts' },
+                s2: { kicker: 'Lunch special', text: 'Soup, main course and fresh juice' },
+                s3: { kicker: 'New hours', big: '7 a.m. – 9 p.m.', text: 'Monday to Saturday' },
+                screen: 'Checkout screen',
+                online: 'Online · Monday to Friday, 7:00 to 18:00',
+                p1: '2-for-1 deal · Image · 10 s',
+                p2: 'Lunch special · Video · 10 s',
+                p3: 'New hours · Image · 10 s',
+                note: 'Change the order, duration or schedule from your panel and the screen updates by itself.'
+            },
+            features: {
+                title: 'miPantalla Features',
+                desc: 'Everything you need to run your advertising screens',
+                f1: { title: 'Cloud management', desc: 'Manage your screens from the browser, whether you are at the business or away.' },
+                f2: { title: 'Images and videos', desc: 'Show promotions, menus, catalogs or brand videos on your TVs.' },
+                f3: { title: 'Time-based scheduling', desc: 'Choose what plays each day and at what time: breakfast in the morning, lunch at noon.' },
+                f4: { title: 'Many screens, one account', desc: 'Manage one or several screens, each with its own content and schedule.' },
+                f5: { title: 'Pairing by code', desc: 'Connect a TV to your account in seconds with a code, no technical setup needed.' },
+                f6: { title: 'Updates without touching the TV', desc: 'Update a price or a promotion from your panel and publish it to your screens, no USB drives.' }
+            },
+            req: {
+                title: 'What Do You Need to Get Started?',
+                desc: 'Equipment you probably already have or can easily get',
+                r1: { title: 'A TV with Android TV', desc: 'A Smart TV with Android TV or Google TV. If your TV is not Android, plug an Android TV stick into its HDMI port.' },
+                r2: { title: 'Internet connection', desc: 'Wi-Fi or a network cable where the screen is, to receive your content.' },
+                r3: { title: 'Your miPantalla account', desc: "Plus your images or videos. If you don't have content yet, we'll guide you in creating it." }
+            },
+            business: {
+                title: 'Advertising Screens for Every Kind of Business',
+                desc: 'Wherever there is a TV and customers watching, miPantalla works for you',
+                b1: { title: 'Restaurants and cafés', desc: 'Digital menu, daily specials and combos that change with the time of day.' },
+                b2: { title: 'Stores and supermarkets', desc: 'Deals, new products and promotions near the checkout.' },
+                b3: { title: 'Pharmacies and drugstores', desc: 'Seasonal campaigns, services and featured products.' },
+                b4: { title: 'Gyms', desc: 'Class schedules, memberships and messages for your members.' },
+                b5: { title: 'Clinics and waiting rooms', desc: 'Useful information and services while your patients wait.' },
+                b6: { title: 'Malls and offices', desc: 'Announcements, internal communications and third-party ads.' }
+            },
+            faq: {
+                title: 'miPantalla FAQ',
+                desc: 'Answers to the most common questions about our advertising screens',
+                q1: { q: 'What is miPantalla?', a: 'miPantalla is digital signage software developed by PalmiSoft in Palmira, Colombia. It lets you manage from the cloud the content shown on your business\'s advertising screens.' },
+                q2: { q: 'What TV do I need to use miPantalla?', a: 'A Smart TV with Android TV or Google TV. If your TV is not Android, you can plug an Android TV stick into the HDMI port and install the miPantalla app there.' },
+                q3: { q: 'What content can I show on my screens?', a: 'Images and videos: promotions, menus, product catalogs, notices for your customers or brand videos.' },
+                q4: { q: 'Can I manage several screens with one account?', a: 'Yes. From your panel you can pair several screens and give each one its own content and schedule.' },
+                q5: { q: 'Can I schedule what plays by day and time?', a: 'Yes. You set the days and times each piece of content is shown, for example the breakfast menu in the morning and the lunch menu at noon.' },
+                q6: { q: 'How do I pair a TV with my account?', a: 'Open the miPantalla app on the TV: a pairing code appears. Type it into your panel and the screen is connected to your account, with no cables or technical setup.' },
+                q7: { q: 'How much does miPantalla cost?', a: 'Write to us through the contact form and we will share the available plans based on how many screens your business has. You can also request a no-commitment demo.' },
+                q8: { q: 'Does miPantalla work in my city?', a: 'Yes. miPantalla is managed from the cloud, so it works in any city in Colombia where your screen has an internet connection: Palmira, Cali, Bogotá, Medellín, Barranquilla or wherever your business is.' }
+            },
+            cta: {
+                title: 'Ready to Switch On Your Ads?',
+                desc: 'Request a miPantalla demo and we will help you set up your first screen',
+                btn: 'Request information'
             }
         }
     }

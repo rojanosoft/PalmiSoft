@@ -6,8 +6,8 @@
 
     <!-- ===== SEO PRIMARY META ===== -->
     <title>PalmiSoft - Software a la medida que impulsa tu negocio | Palmira, Colombia</title>
-    <meta name="description" content="PalmiSoft: desarrollo de software a la medida, software POS para negocios (miPOS), automatización RPA y chatbots en Palmira, Valle del Cauca, Colombia.">
-    <meta name="keywords" content="desarrollo software Palmira, software a la medida Colombia, software POS, punto de venta web, miPOS, automatización RPA, Java, Python, Angular, Spring Boot, PostgreSQL, Oracle, MySQL, Node.js, desarrollo web Palmira, PalmiSoft">
+    <meta name="description" content="PalmiSoft: desarrollo de software a la medida, software POS para negocios (miPOS), pantallas publicitarias (miPantalla), automatización RPA y chatbots en Palmira, Valle del Cauca, Colombia.">
+    <meta name="keywords" content="desarrollo software Palmira, software a la medida Colombia, software POS, punto de venta web, miPOS, pantallas publicitarias, miPantalla, automatización RPA, Java, Python, Angular, Spring Boot, PostgreSQL, Oracle, MySQL, Node.js, desarrollo web Palmira, PalmiSoft">
     <meta name="author" content="PalmiSoft">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -95,10 +95,16 @@
           "paymentAccepted": "Transferencia bancaria, efectivo",
           "areaServed": "Colombia",
           "sameAs": ["https://www.instagram.com/palmisoftco/"],
-          "makesOffer": {
-            "@type": "Offer",
-            "itemOffered": { "@id": "https://palmisoft.com.co/mipos.html#app" }
-          }
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@id": "https://palmisoft.com.co/mipos.html#app" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@id": "https://palmisoft.com.co/mipantalla.html#app" }
+            }
+          ]
         },
         {
           "@type": "WebSite",
@@ -136,7 +142,8 @@
             { "@type": "ListItem", "position": 3, "name": "Gestión de Bases de Datos" },
             { "@type": "ListItem", "position": 4, "name": "Desarrollo de Aplicaciones" },
             { "@type": "ListItem", "position": 5, "name": "Creación de ChatBots" },
-            { "@type": "ListItem", "position": 6, "name": "Software POS miPOS", "url": "https://palmisoft.com.co/mipos.html" }
+            { "@type": "ListItem", "position": 6, "name": "Software POS miPOS", "url": "https://palmisoft.com.co/mipos.html" },
+            { "@type": "ListItem", "position": 7, "name": "Pantallas publicitarias miPantalla", "url": "https://palmisoft.com.co/mipantalla.html" }
           ]
         }
       ]
@@ -474,6 +481,26 @@
                         </div>
                     </div>
                 </article>
+                <article class="app-card">
+                    <a href="mipantalla.html" class="app-card-logo">
+                        <img src="img/mipantalla/miPantalla-light.svg" alt="miPantalla - Software para pantallas publicitarias" width="660" height="182" loading="lazy">
+                    </a>
+                    <div class="app-card-body">
+                        <h3 class="app-card-category" data-i18n="apps.mipantalla.category">Pantallas publicitarias · Señalización digital</h3>
+                        <p class="app-card-desc" data-i18n="apps.mipantalla.desc">Gestiona desde la nube la publicidad de tus televisores: sube imágenes o videos, vincula tu Android TV o TV stick, programa horarios y publica.</p>
+                        <p class="app-card-price"><strong data-i18n="apps.mipantalla.price">Planes a tu medida</strong></p>
+                        <a href="contacto.html?app=mipantalla&amp;plan=demo" class="app-card-trial">
+                            <i class="fas fa-play-circle"></i>
+                            <span data-i18n="apps.mipantalla.demo">Demostración sin compromiso</span>
+                            <span class="app-card-trial-link"><span data-i18n="apps.mipos.trialCta">Solicitar</span> <i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <div class="app-card-actions">
+                            <a href="mipantalla.html" class="btn btn-primary">
+                                <span data-i18n="apps.card.details">Ver detalles</span> <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
             </div>
             <div class="apps-more">
                 <a href="aplicaciones.html" class="service-card-cta">
@@ -523,6 +550,7 @@
                         <li><a href="#servicios" data-i18n="footer.links.s4">Desarrollo de Aplicaciones</a></li>
                         <li><a href="chatbots.html" data-i18n="footer.links.s5">ChatBots</a></li>
                         <li><a href="mipos.html" data-i18n="footer.links.pos">Software POS miPOS</a></li>
+                        <li><a href="mipantalla.html" data-i18n="footer.links.screens">Pantallas publicitarias miPantalla</a></li>
                     </ul>
                 </div>
 
