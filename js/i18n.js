@@ -428,38 +428,48 @@ const translations = {
                 featured: 'Recomendado',
                 month: '/mes',
                 cta: 'Me interesa',
-                note: 'Precios mensuales en pesos colombianos (COP).',
+                note: 'Precios mensuales en pesos colombianos (COP). La inversión en anuncios se paga aparte, directamente a Google.',
+                quote: 'A cotizar',
+                quoteCta: 'Cotizar mi tienda',
                 p1: {
                     name: 'Plan Esencial',
-                    desc: 'Para mostrar tu negocio y recibir mensajes.',
-                    f1: 'Una página con tus secciones principales',
-                    f2: 'Botón de WhatsApp y formulario',
-                    f3: 'Alojamiento y certificado SSL',
-                    f4: 'Ubicación en el mapa y redes sociales'
+                    desc: 'Para tener presencia en internet y recibir mensajes.',
+                    f1: 'Sitio de 1 página',
+                    f2: 'Diseño adaptable a celulares',
+                    f3: 'Blog',
+                    f4: 'SEO básico',
+                    f5: 'Perfil de tu negocio en Google',
+                    f6: 'Alojamiento y certificado SSL',
+                    f7: 'Soporte por correo y WhatsApp'
                 },
                 p2: {
                     name: 'Plan Pro',
-                    desc: 'Para explicar tus servicios y aparecer en buscadores.',
+                    desc: 'Para explicar tus servicios y mejorar en buscadores.',
                     f1: 'Todo lo del Plan Esencial',
-                    f2: 'Varias páginas, una por servicio',
-                    f3: 'Configuración SEO por página',
-                    f4: 'Estadísticas de visitas'
+                    f2: 'Hasta 5 páginas',
+                    f3: 'Optimización de tu perfil en Google',
+                    f4: 'Reporte SEO mensual',
+                    f5: '1 revisión de diseño al mes'
                 },
                 p3: {
                     name: 'Plan Business',
-                    desc: 'Para mostrar tus productos y publicar contenido.',
+                    desc: 'Para atraer clientes con SEO y anuncios.',
                     f1: 'Todo lo del Plan Pro',
-                    f2: 'Catálogo de productos',
-                    f3: 'Pedidos por WhatsApp',
-                    f4: 'Blog para publicar novedades'
+                    f2: 'Hasta 10 páginas',
+                    f3: 'Contenido SEO para tu blog',
+                    f4: 'SEO completo y optimización continua',
+                    f5: 'Gestión de Google Ads',
+                    f6: 'Revisiones de diseño ilimitadas',
+                    f7: 'Soporte prioritario por WhatsApp y teléfono'
                 },
                 p4: {
                     name: 'Plan Negocio',
                     desc: 'Para vender y cobrar en línea.',
-                    f1: 'Todo lo del Plan Business',
-                    f2: 'Tienda en línea con carrito',
+                    f1: 'Tienda en línea con carrito de compras',
+                    f2: 'Catálogo de productos',
                     f3: 'Integración con pasarela de pagos',
-                    f4: 'Pedidos con aviso a tu correo'
+                    f4: 'Pedidos con aviso a tu correo',
+                    f5: 'Alojamiento y certificado SSL'
                 }
             },
             steps: {
@@ -490,7 +500,7 @@ const translations = {
                 },
                 q6: {
                     q: '¿Cuánto cuesta una página web con pago mensual?',
-                    a: 'El Plan Esencial cuesta $99.900 al mes, el Plan Pro $199.900, el Plan Business $349.900 y el Plan Negocio $499.900. Los valores están en pesos colombianos.'
+                    a: 'El Plan Esencial cuesta $99.900 al mes, el Plan Pro $199.900 y el Plan Business $349.900, en pesos colombianos. Las tiendas en línea se cotizan según tus productos y la forma de pago que necesites.'
                 },
                 q2: {
                     q: '¿Puedo usar un dominio que ya tengo?',
@@ -1404,38 +1414,48 @@ const translations = {
                 featured: 'Recommended',
                 month: '/month',
                 cta: 'I\'m interested',
-                note: 'Monthly prices in Colombian pesos (COP).',
+                note: 'Monthly prices in Colombian pesos (COP). Ad spend is paid separately, directly to Google.',
+                quote: 'Custom quote',
+                quoteCta: 'Get a quote for my store',
                 p1: {
                     name: 'Esencial Plan',
-                    desc: 'To present your business and receive messages.',
-                    f1: 'One page with your main sections',
-                    f2: 'WhatsApp button and form',
-                    f3: 'Hosting and SSL certificate',
-                    f4: 'Map location and social media'
+                    desc: 'To get online and receive messages.',
+                    f1: '1-page website',
+                    f2: 'Mobile-friendly design',
+                    f3: 'Blog',
+                    f4: 'Basic SEO',
+                    f5: 'Your business profile on Google',
+                    f6: 'Hosting and SSL certificate',
+                    f7: 'Email and WhatsApp support'
                 },
                 p2: {
                     name: 'Pro Plan',
-                    desc: 'To explain your services and appear in search engines.',
+                    desc: 'To explain your services and improve in search engines.',
                     f1: 'Everything in the Esencial Plan',
-                    f2: 'Several pages, one per service',
-                    f3: 'SEO setup for each page',
-                    f4: 'Visitor statistics'
+                    f2: 'Up to 5 pages',
+                    f3: 'Optimization of your Google profile',
+                    f4: 'Monthly SEO report',
+                    f5: '1 design revision per month'
                 },
                 p3: {
                     name: 'Business Plan',
-                    desc: 'To show your products and publish content.',
+                    desc: 'To attract customers with SEO and ads.',
                     f1: 'Everything in the Pro Plan',
-                    f2: 'Product catalog',
-                    f3: 'Orders through WhatsApp',
-                    f4: 'Blog for your news'
+                    f2: 'Up to 10 pages',
+                    f3: 'SEO content for your blog',
+                    f4: 'Full SEO and ongoing optimization',
+                    f5: 'Google Ads management',
+                    f6: 'Unlimited design revisions',
+                    f7: 'Priority support by WhatsApp and phone'
                 },
                 p4: {
                     name: 'Negocio Plan',
                     desc: 'To sell and get paid online.',
-                    f1: 'Everything in the Business Plan',
-                    f2: 'Online store with cart',
+                    f1: 'Online store with shopping cart',
+                    f2: 'Product catalog',
                     f3: 'Payment gateway integration',
-                    f4: 'Orders with a notice to your email'
+                    f4: 'Orders with a notice to your email',
+                    f5: 'Hosting and SSL certificate'
                 }
             },
             steps: {
@@ -1466,7 +1486,7 @@ const translations = {
                 },
                 q6: {
                     q: 'How much does a monthly-payment website cost?',
-                    a: 'The Esencial Plan costs $99,900 per month, the Pro Plan $199,900, the Business Plan $349,900 and the Negocio Plan $499,900. Amounts are in Colombian pesos.'
+                    a: 'The Esencial Plan costs $99,900 per month, the Pro Plan $199,900 and the Business Plan $349,900, in Colombian pesos. Online stores are quoted based on your products and the payment method you need.'
                 },
                 q2: {
                     q: 'Can I use a domain I already own?',

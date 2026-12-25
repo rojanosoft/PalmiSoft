@@ -2777,8 +2777,15 @@ h3.app-card-category {
     max-width: none;
 }
 
-.pricing-grid-4 .pricing-amount {
+.pricing-grid-4 .pricing-amount,
+.pricing-quote {
     font-size: 2rem;
+}
+
+.pricing-quote {
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--primary-color);
 }
 
 .process-list {
