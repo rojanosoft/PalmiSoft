@@ -155,10 +155,10 @@
                     <p class="contact-form-description" data-i18n="contact.form.desc">Completa el formulario y nos pondremos en contacto contigo lo antes posible.</p>
                     
                     <form id="contactForm" class="contact-form" novalidate>
-                        <!-- App of interest (filled by script.js from ?app=...&plan=...) -->
+                        <!-- App or service of interest (filled by script.js from ?app=... or ?servicio=..., plus &plan=...) -->
                         <div id="app-interest" class="app-interest" hidden>
                             <i class="fas fa-mobile-alt"></i>
-                            <span data-i18n="form.interest.label">Aplicación de interés:</span>
+                            <span id="app-interest-label" data-i18n="form.interest.label">Aplicación de interés:</span>
                             <strong id="app-interest-name"></strong>
                             <span id="app-interest-plan" class="app-interest-plan" hidden></span>
                         </div>
@@ -234,7 +234,10 @@
                             <select id="asunto" name="asunto" class="form-input" required>
                                 <option value="" data-i18n="form.asunto.default">Selecciona un asunto</option>
                                 <option value="cotizacion" data-i18n="form.asunto.opt1">Solicitud de cotización</option>
+                                <option value="paginas-web" data-i18n="form.asunto.opt8">Páginas web</option>
+                                <option value="apps-android" data-i18n="form.asunto.opt9">Apps Android</option>
                                 <option value="desarrollo" data-i18n="form.asunto.opt2">Desarrollo de software</option>
+                                <option value="chatbots" data-i18n="form.asunto.opt10">ChatBots</option>
                                 <option value="automatizacion" data-i18n="form.asunto.opt3">Automatización / RPA</option>
                                 <option value="soporte" data-i18n="form.asunto.opt4">Soporte técnico</option>
                                 <option value="consulta" data-i18n="form.asunto.opt5">Consulta general</option>
@@ -347,10 +350,11 @@
                 <div class="footer-section">
                     <h4 class="footer-subtitle" data-i18n="footer.services">Servicios</h4>
                     <ul class="footer-links">
-                        <li><a href="index.html#servicios" data-i18n="footer.links.s1">Desarrollo de Software</a></li>
+                        <li><a href="paginas-web.html" data-i18n="footer.links.web">Páginas Web</a></li>
+                        <li><a href="software-a-la-medida.html" data-i18n="footer.links.s1">Desarrollo de Software</a></li>
                         <li><a href="index.html#servicios" data-i18n="footer.links.s2">Automatización y RPA</a></li>
                         <li><a href="index.html#servicios" data-i18n="footer.links.s3">Bases de Datos</a></li>
-                        <li><a href="index.html#servicios" data-i18n="footer.links.s4">Desarrollo de Aplicaciones</a></li>
+                        <li><a href="apps-android.html" data-i18n="footer.links.s4">Apps Android</a></li>
                         <li><a href="chatbots.html" data-i18n="footer.links.s5">ChatBots</a></li>
                         <li><a href="mipos.html" data-i18n="footer.links.pos">Software POS miPOS</a></li>
                         <li><a href="mipantalla.html" data-i18n="footer.links.screens">Pantallas publicitarias miPantalla</a></li>

@@ -2761,3 +2761,74 @@ h3.app-card-category {
         border-width: 8px;
     }
 }
+
+/* ============= SERVICE DETAIL PAGES ============= */
+.service-hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.pricing-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-sm);
+    max-width: none;
+}
+
+.pricing-grid-4 .pricing-amount,
+.pricing-quote {
+    font-size: 2rem;
+}
+
+.pricing-quote {
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--primary-color);
+}
+
+.process-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+}
+
+.process-item {
+    border-top: 2px solid var(--primary-color);
+    padding-top: var(--spacing-sm);
+}
+
+.process-number {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-xs);
+}
+
+@media (max-width: 1024px) {
+    .pricing-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .process-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-grid-4 {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .process-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -6,14 +6,14 @@
 
   <url>
     <loc>https://palmisoft.com.co/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.00</priority>
   </url>
 
   <url>
     <loc>https://palmisoft.com.co/contacto.html</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -27,9 +27,30 @@
 
   <url>
     <loc>https://palmisoft.com.co/chatbots.html</loc>
-    <lastmod>2026-04-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://palmisoft.com.co/paginas-web.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://palmisoft.com.co/apps-android.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://palmisoft.com.co/software-a-la-medida.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
   </url>
 
   <url>
