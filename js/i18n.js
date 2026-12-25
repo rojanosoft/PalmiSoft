@@ -49,7 +49,8 @@ const translations = {
                 f1: 'Análisis de requerimientos',
                 f2: 'Arquitectura escalable',
                 f3: 'Desarrollo ágil',
-                f4: 'Mantenimiento continuo'
+                f4: 'Mantenimiento continuo',
+                cta: 'Ver más'
             },
             s2: {
                 title: 'Automatización y RPA',
@@ -68,12 +69,13 @@ const translations = {
                 f4: 'Optimización de queries'
             },
             s4: {
-                title: 'Desarrollo de Aplicaciones',
-                desc: 'Aplicaciones web y móviles modernas, intuitivas y escalables con las mejores prácticas de desarrollo.',
-                f1: 'Aplicaciones web',
-                f2: 'Interfaces modernas',
-                f3: 'Diseño responsive',
-                f4: 'Experiencia de usuario'
+                title: 'Desarrollo de Apps Android',
+                desc: 'Apps para celulares, tabletas y Android TV: diseño, desarrollo, conexión con tus sistemas y publicación en Google Play.',
+                f1: 'Diseño de pantallas',
+                f2: 'Conexión con tus sistemas',
+                f3: 'Notificaciones y ubicación',
+                f4: 'Publicación en Google Play',
+                cta: 'Ver más'
             },
             s5: {
                 title: 'Creación de ChatBots',
@@ -82,6 +84,15 @@ const translations = {
                 f2: 'Respuestas automatizadas',
                 f3: 'Reducción de costos operativos',
                 f4: 'Integración con tus sistemas',
+                cta: 'Ver más'
+            },
+            s6: {
+                title: 'Páginas Web con Pago Mensual',
+                desc: 'Diseñamos, publicamos y mantenemos la página de tu negocio por una cuota mensual en pesos colombianos.',
+                f1: 'Diseño con tu marca',
+                f2: 'Alojamiento y certificado SSL',
+                f3: 'Contacto por WhatsApp',
+                f4: 'Mantenimiento y soporte',
                 cta: 'Ver más'
             }
         },
@@ -105,10 +116,11 @@ const translations = {
             company: 'Empresa',
             contact: 'Contacto',
             links: {
+                web: 'Páginas Web',
                 s1: 'Desarrollo de Software',
                 s2: 'Automatización y RPA',
                 s3: 'Bases de Datos',
-                s4: 'Desarrollo de Aplicaciones',
+                s4: 'Apps Android',
                 s5: 'ChatBots',
                 pos: 'Software POS miPOS',
                 screens: 'Pantallas publicitarias miPantalla',
@@ -166,11 +178,22 @@ const translations = {
                 opt4: 'Soporte técnico',
                 opt5: 'Consulta general',
                 opt6: 'Otro',
-                opt7: 'Información sobre aplicaciones'
+                opt7: 'Información sobre aplicaciones',
+                opt8: 'Páginas web',
+                opt9: 'Apps Android',
+                opt10: 'ChatBots'
             },
             interest: {
                 label: 'Aplicación de interés:',
                 message: 'Hola, me interesa la aplicación {app}{plan}. Me gustaría recibir más información.'
+            },
+            serviceInterest: {
+                label: 'Servicio de interés:',
+                message: 'Hola, me interesa el servicio de {servicio}{plan}. Me gustaría recibir más información.',
+                web: 'páginas web',
+                android: 'apps Android',
+                medida: 'aplicaciones a la medida',
+                chatbots: 'chatbots'
             },
             mensaje: { label: 'Mensaje', placeholder: 'Cuéntanos sobre tu proyecto o necesidad...' },
             privacy: {
@@ -359,6 +382,295 @@ const translations = {
                 formBtn: 'Formulario de contacto'
             },
             back: 'Volver al inicio'
+        },
+        webs: {
+            page: {
+                title: 'Páginas Web con Pago Mensual en Colombia | PalmiSoft',
+                crumb: 'Páginas web'
+            },
+            hero: {
+                title: 'Páginas web con pago mensual para tu negocio',
+                desc: 'Diseñamos tu página, la publicamos y la mantenemos funcionando por una cuota mensual en pesos colombianos. Tú atiendes tu negocio y nosotros nos encargamos de la parte técnica.',
+                cta: 'Solicitar cotización',
+                whatsapp: 'Escribir por WhatsApp'
+            },
+            inc: {
+                title: 'Qué incluye tu página',
+                desc: 'Todo lo necesario para que tus clientes te encuentren y te escriban',
+                i1: {
+                    title: 'Diseño con tu marca',
+                    desc: 'Usamos tu logo, tus colores y tus fotos para que la página se reconozca como tuya.'
+                },
+                i2: {
+                    title: 'Se ve bien en el celular',
+                    desc: 'Adaptamos cada sección a celulares, tabletas y computadores.'
+                },
+                i3: {
+                    title: 'Contacto por WhatsApp',
+                    desc: 'Un botón abre la conversación contigo, y un formulario recibe las solicitudes por correo.'
+                },
+                i4: {
+                    title: 'Alojamiento y certificado SSL',
+                    desc: 'Tu página queda publicada con conexión segura (https), sin que contrates el servidor aparte.'
+                },
+                i5: {
+                    title: 'Lista para Google',
+                    desc: 'Configuramos títulos, descripciones y mapa del sitio para que los buscadores la puedan leer.'
+                },
+                i6: {
+                    title: 'Mantenimiento y soporte',
+                    desc: 'Cuidamos la parte técnica y hacemos los cambios de contenido incluidos en tu plan.'
+                }
+            },
+            plans: {
+                title: 'Planes de páginas web',
+                desc: 'Elige el punto de partida. Confirmamos la mensualidad según lo que necesita tu negocio.',
+                featured: 'Recomendado',
+                price: 'Pago mensual',
+                cta: 'Cotizar este plan',
+                note: 'Las mensualidades se cotizan en pesos colombianos (COP).',
+                p1: {
+                    name: 'Plan Esencial',
+                    desc: 'Para mostrar tu negocio y recibir mensajes.',
+                    f1: 'Una página con tus secciones principales',
+                    f2: 'Botón de WhatsApp y formulario',
+                    f3: 'Alojamiento y certificado SSL',
+                    f4: 'Ubicación en el mapa y redes sociales'
+                },
+                p2: {
+                    name: 'Plan Negocio',
+                    desc: 'Para explicar tus servicios y aparecer en buscadores.',
+                    f1: 'Todo lo del Plan Esencial',
+                    f2: 'Varias páginas, una por servicio',
+                    f3: 'Blog para publicar novedades',
+                    f4: 'Configuración SEO por página',
+                    f5: 'Estadísticas de visitas'
+                },
+                p3: {
+                    name: 'Plan Tienda',
+                    desc: 'Para vender tus productos en línea.',
+                    f1: 'Todo lo del Plan Negocio',
+                    f2: 'Catálogo de productos y carrito',
+                    f3: 'Integración con pasarela de pagos',
+                    f4: 'Pedidos con aviso a tu correo'
+                }
+            },
+            steps: {
+                title: 'Cómo trabajamos',
+                desc: 'De la primera conversación a tu página publicada',
+                s1: {
+                    title: 'Nos cuentas de tu negocio',
+                    desc: 'Definimos qué ofreces, a quién y qué debe hacer un cliente al entrar.'
+                },
+                s2: {
+                    title: 'Diseñamos la propuesta',
+                    desc: 'Te mostramos cómo se verá la página y ajustamos contigo textos e imágenes.'
+                },
+                s3: {
+                    title: 'Publicamos',
+                    desc: 'Conectamos tu dominio, probamos en celular y computador, y la dejamos en línea.'
+                },
+                s4: {
+                    title: 'La mantenemos al día',
+                    desc: 'Seguimos a cargo del funcionamiento y de los cambios incluidos en tu plan.'
+                }
+            },
+            faq: {
+                title: 'Preguntas frecuentes',
+                q1: {
+                    q: '¿Cómo funciona el pago mensual?',
+                    a: 'Pagas una cuota fija cada mes por el servicio de tu página: alojamiento, certificado SSL, mantenimiento y soporte. El valor y las condiciones quedan escritos en la cotización antes de empezar.'
+                },
+                q2: {
+                    q: '¿Puedo usar un dominio que ya tengo?',
+                    a: 'Sí. Conectamos tu dominio actual, sea .com, .co o .com.co. Si todavía no tienes uno, te ayudamos a elegirlo y registrarlo.'
+                },
+                q3: {
+                    q: 'Ya tengo una página, ¿la pueden rediseñar?',
+                    a: 'Sí. Revisamos lo que tienes, conservamos el contenido que sirve y te proponemos una versión nueva.'
+                },
+                q4: {
+                    q: '¿Qué necesito para empezar?',
+                    a: 'Tu logo, algunas fotos y una lista de lo que vendes. Si te falta algo, lo resolvemos contigo durante el diseño.'
+                },
+                q5: {
+                    q: '¿Puedo agregar un chatbot a mi página?',
+                    a: 'Sí. El chatbot se cotiza como un servicio adicional y puede atender en tu página y en WhatsApp.'
+                }
+            },
+            cta: {
+                title: 'Cuéntanos qué negocio tienes',
+                desc: 'Te respondemos con el plan que te conviene y su valor mensual',
+                btn: 'Solicitar cotización'
+            }
+        },
+        androidApps: {
+            page: {
+                title: 'Desarrollo de Apps Android en Colombia | PalmiSoft',
+                crumb: 'Apps Android'
+            },
+            hero: {
+                title: 'Desarrollo de apps Android para tu empresa',
+                desc: 'Creamos la aplicación que tus clientes o tu equipo llevan en el celular: la diseñamos, la desarrollamos, la conectamos con tus sistemas y te acompañamos a publicarla en Google Play.',
+                cta: 'Cotizar mi app',
+                whatsapp: 'Escribir por WhatsApp'
+            },
+            inc: {
+                title: 'Qué apps podemos crear',
+                desc: 'Partimos de una tarea concreta que tu app debe resolver',
+                i1: {
+                    title: 'Pedidos y domicilios',
+                    desc: 'Tus clientes ven el catálogo, piden y siguen el estado de su pedido.'
+                },
+                i2: {
+                    title: 'Citas y reservas',
+                    desc: 'Agenda disponible desde el celular, con recordatorios para tus clientes.'
+                },
+                i3: {
+                    title: 'Trabajo en campo',
+                    desc: 'Tu equipo registra visitas, fotos y ubicación, incluso cuando se queda sin señal.'
+                },
+                i4: {
+                    title: 'Ventas e inventario',
+                    desc: 'Consulta existencias y registra ventas con los datos de tu sistema.'
+                },
+                i5: {
+                    title: 'Fidelización de clientes',
+                    desc: 'Puntos, promociones y notificaciones para que tus clientes regresen.'
+                },
+                i6: {
+                    title: 'Televisores y tabletas',
+                    desc: 'Apps para otros equipos Android, como tabletas de atención y Android TV.'
+                }
+            },
+            steps: {
+                title: 'Cómo desarrollamos tu app',
+                desc: 'Ves avances en tu celular antes de la entrega final',
+                s1: {
+                    title: 'Definimos el alcance',
+                    desc: 'Acordamos qué hará la primera versión y qué puede esperar.'
+                },
+                s2: {
+                    title: 'Diseñamos las pantallas',
+                    desc: 'Revisas el recorrido completo antes de que empecemos a programar.'
+                },
+                s3: {
+                    title: 'Desarrollamos y probamos',
+                    desc: 'Instalas versiones de prueba en tu celular y nos dices qué ajustar.'
+                },
+                s4: {
+                    title: 'Publicamos en Google Play',
+                    desc: 'Preparamos la ficha, las imágenes y los requisitos de la tienda.'
+                }
+            },
+            faq: {
+                title: 'Preguntas frecuentes',
+                q1: {
+                    q: '¿Cuánto cuesta desarrollar una app Android?',
+                    a: 'Depende de las pantallas, los usuarios y los sistemas con los que se conecte. Primero definimos el alcance contigo y después te entregamos una cotización en pesos colombianos.'
+                },
+                q2: {
+                    q: '¿Qué necesito para publicarla en Google Play?',
+                    a: 'Una cuenta de desarrollador de Google Play, que tiene un pago único de registro que cobra Google, y una política de privacidad. Te guiamos para crear la cuenta a nombre de tu empresa.'
+                },
+                q3: {
+                    q: '¿La app puede conectarse con mi sistema actual?',
+                    a: 'Sí, si tu sistema permite el intercambio de datos. Lo revisamos al definir el alcance y, si hace falta, desarrollamos el servicio de conexión.'
+                },
+                q4: {
+                    q: '¿Una app o una página web?',
+                    a: 'Si quieres que te encuentren y te escriban, empieza por una página web. Una app conviene cuando las mismas personas la usan seguido, o cuando necesitas cámara, ubicación, notificaciones o trabajo sin conexión.'
+                }
+            },
+            cta: {
+                title: '¿Qué debería resolver tu app?',
+                desc: 'Descríbenos la tarea y te decimos cómo la abordaríamos',
+                btn: 'Cotizar mi app'
+            }
+        },
+        customSoft: {
+            page: {
+                title: 'Aplicaciones y Software a la Medida en Colombia | PalmiSoft',
+                crumb: 'Aplicaciones a la medida'
+            },
+            hero: {
+                title: 'Software y aplicaciones a la medida para tu empresa',
+                desc: 'Cuando un programa genérico te obliga a trabajar en hojas de cálculo aparte, desarrollamos un sistema web que sigue tus procesos, tus reglas y tus reportes.',
+                cta: 'Contar mi proyecto',
+                whatsapp: 'Escribir por WhatsApp'
+            },
+            inc: {
+                title: 'Sistemas que desarrollamos',
+                desc: 'Algunos puntos de partida, que ajustamos a tu forma de trabajar',
+                i1: {
+                    title: 'Gestión de clientes',
+                    desc: 'Contactos, cotizaciones y seguimiento comercial en un solo lugar.'
+                },
+                i2: {
+                    title: 'Inventarios y pedidos',
+                    desc: 'Entradas, salidas y existencias por bodega o sede.'
+                },
+                i3: {
+                    title: 'Órdenes de servicio',
+                    desc: 'Asignación de trabajos, estados y evidencia de lo realizado.'
+                },
+                i4: {
+                    title: 'Portales para clientes',
+                    desc: 'Tus clientes consultan documentos, pagos o solicitudes por su cuenta.'
+                },
+                i5: {
+                    title: 'Reportes y tableros',
+                    desc: 'Los indicadores de tu negocio con datos tomados de tu operación.'
+                },
+                i6: {
+                    title: 'Integración entre sistemas',
+                    desc: 'Conectamos programas que hoy obligan a digitar la información dos veces.'
+                }
+            },
+            steps: {
+                title: 'Cómo trabajamos',
+                desc: 'Entregamos por etapas para que empieces a usar lo más importante primero',
+                s1: {
+                    title: 'Entendemos tu proceso',
+                    desc: 'Vemos cómo trabajan hoy y dónde se pierde tiempo o información.'
+                },
+                s2: {
+                    title: 'Proponemos y cotizamos',
+                    desc: 'Recibes el alcance por etapas, con el valor de cada una.'
+                },
+                s3: {
+                    title: 'Desarrollamos por entregas',
+                    desc: 'Pruebas cada avance con datos reales y corregimos sobre la marcha.'
+                },
+                s4: {
+                    title: 'Capacitamos y damos soporte',
+                    desc: 'Acompañamos a tu equipo en el arranque y en las mejoras siguientes.'
+                }
+            },
+            faq: {
+                title: 'Preguntas frecuentes',
+                q1: {
+                    q: '¿Cuándo conviene un software a la medida?',
+                    a: 'Cuando tu proceso es distinto a lo que ofrecen los programas del mercado, o cuando pagas varios y ninguno se comunica con el otro. Si una solución existente te sirve, también te lo diremos.'
+                },
+                q2: {
+                    q: '¿Cuánto cuesta?',
+                    a: 'Depende del número de procesos, usuarios e integraciones. Lo dividimos en etapas y cotizamos cada una en pesos colombianos.'
+                },
+                q3: {
+                    q: '¿Puedo pasar la información que tengo en Excel?',
+                    a: 'Sí. Revisamos tus archivos, los organizamos y los cargamos en el nuevo sistema.'
+                },
+                q4: {
+                    q: '¿Funciona en el celular?',
+                    a: 'Sí. Los sistemas web que desarrollamos se usan desde el navegador del computador, la tableta o el celular. Si necesitas una app instalada, también la desarrollamos para Android.'
+                }
+            },
+            cta: {
+                title: 'Cuéntanos qué proceso quieres mejorar',
+                desc: 'Lo revisamos contigo y te proponemos por dónde empezar',
+                btn: 'Contar mi proyecto'
+            }
         },
         chatbots: {
             page: {
@@ -702,7 +1014,8 @@ const translations = {
                 f1: 'Requirements analysis',
                 f2: 'Scalable architecture',
                 f3: 'Agile development',
-                f4: 'Continuous maintenance'
+                f4: 'Continuous maintenance',
+                cta: 'Learn more'
             },
             s2: {
                 title: 'Automation & RPA',
@@ -721,12 +1034,13 @@ const translations = {
                 f4: 'Query optimization'
             },
             s4: {
-                title: 'Application Development',
-                desc: 'Modern, intuitive and scalable web and mobile applications using the best development practices.',
-                f1: 'Web applications',
-                f2: 'Modern interfaces',
-                f3: 'Responsive design',
-                f4: 'User experience'
+                title: 'Android App Development',
+                desc: 'Apps for phones, tablets and Android TV: design, development, connection to your systems and publishing on Google Play.',
+                f1: 'Screen design',
+                f2: 'Connection to your systems',
+                f3: 'Notifications and location',
+                f4: 'Publishing on Google Play',
+                cta: 'Learn more'
             },
             s5: {
                 title: 'ChatBot Creation',
@@ -735,6 +1049,15 @@ const translations = {
                 f2: 'Automated responses',
                 f3: 'Reduced operating costs',
                 f4: 'Integration with your systems',
+                cta: 'Learn more'
+            },
+            s6: {
+                title: 'Monthly-Payment Websites',
+                desc: 'We design, publish and maintain your business website for a monthly fee in Colombian pesos.',
+                f1: 'Design with your brand',
+                f2: 'Hosting and SSL certificate',
+                f3: 'WhatsApp contact',
+                f4: 'Maintenance and support',
                 cta: 'Learn more'
             }
         },
@@ -758,10 +1081,11 @@ const translations = {
             company: 'Company',
             contact: 'Contact',
             links: {
+                web: 'Websites',
                 s1: 'Software Development',
                 s2: 'Automation & RPA',
                 s3: 'Databases',
-                s4: 'App Development',
+                s4: 'Android Apps',
                 s5: 'ChatBots',
                 pos: 'miPOS POS Software',
                 screens: 'miPantalla Advertising Screens',
@@ -819,11 +1143,22 @@ const translations = {
                 opt4: 'Technical support',
                 opt5: 'General inquiry',
                 opt6: 'Other',
-                opt7: 'App information'
+                opt7: 'App information',
+                opt8: 'Websites',
+                opt9: 'Android apps',
+                opt10: 'ChatBots'
             },
             interest: {
                 label: 'App of interest:',
                 message: "Hi, I'm interested in the {app} app{plan}. I'd like to receive more information."
+            },
+            serviceInterest: {
+                label: 'Service of interest:',
+                message: 'Hi, I\'m interested in your {servicio} service{plan}. I\'d like to receive more information.',
+                web: 'website',
+                android: 'Android app development',
+                medida: 'custom application',
+                chatbots: 'chatbot'
             },
             mensaje: { label: 'Message', placeholder: 'Tell us about your project or need...' },
             privacy: {
@@ -1012,6 +1347,295 @@ const translations = {
                 formBtn: 'Contact form'
             },
             back: 'Back to Home'
+        },
+        webs: {
+            page: {
+                title: 'Monthly-Payment Websites in Colombia | PalmiSoft',
+                crumb: 'Websites'
+            },
+            hero: {
+                title: 'Monthly-payment websites for your business',
+                desc: 'We design your website, publish it and keep it running for a monthly fee in Colombian pesos. You take care of your business and we take care of the technical side.',
+                cta: 'Request a quote',
+                whatsapp: 'Message us on WhatsApp'
+            },
+            inc: {
+                title: 'What your website includes',
+                desc: 'Everything your customers need to find you and write to you',
+                i1: {
+                    title: 'Design with your brand',
+                    desc: 'We use your logo, colors and photos so the site is recognizably yours.'
+                },
+                i2: {
+                    title: 'Looks right on phones',
+                    desc: 'We adapt every section to phones, tablets and computers.'
+                },
+                i3: {
+                    title: 'WhatsApp contact',
+                    desc: 'A button opens a chat with you, and a form sends requests to your email.'
+                },
+                i4: {
+                    title: 'Hosting and SSL certificate',
+                    desc: 'Your site is published over a secure connection (https), with no separate server to hire.'
+                },
+                i5: {
+                    title: 'Ready for Google',
+                    desc: 'We set up titles, descriptions and a sitemap so search engines can read it.'
+                },
+                i6: {
+                    title: 'Maintenance and support',
+                    desc: 'We look after the technical side and make the content changes included in your plan.'
+                }
+            },
+            plans: {
+                title: 'Website plans',
+                desc: 'Choose a starting point. We confirm the monthly fee based on what your business needs.',
+                featured: 'Recommended',
+                price: 'Monthly payment',
+                cta: 'Get a quote for this plan',
+                note: 'Monthly fees are quoted in Colombian pesos (COP).',
+                p1: {
+                    name: 'Essential Plan',
+                    desc: 'To present your business and receive messages.',
+                    f1: 'One page with your main sections',
+                    f2: 'WhatsApp button and form',
+                    f3: 'Hosting and SSL certificate',
+                    f4: 'Map location and social media'
+                },
+                p2: {
+                    name: 'Business Plan',
+                    desc: 'To explain your services and appear in search engines.',
+                    f1: 'Everything in the Essential Plan',
+                    f2: 'Several pages, one per service',
+                    f3: 'Blog for your news',
+                    f4: 'SEO setup for each page',
+                    f5: 'Visitor statistics'
+                },
+                p3: {
+                    name: 'Store Plan',
+                    desc: 'To sell your products online.',
+                    f1: 'Everything in the Business Plan',
+                    f2: 'Product catalog and cart',
+                    f3: 'Payment gateway integration',
+                    f4: 'Orders with a notice to your email'
+                }
+            },
+            steps: {
+                title: 'How we work',
+                desc: 'From the first conversation to your published site',
+                s1: {
+                    title: 'You tell us about your business',
+                    desc: 'We define what you offer, to whom, and what a customer should do on arrival.'
+                },
+                s2: {
+                    title: 'We design the proposal',
+                    desc: 'We show you how the site will look and adjust text and images with you.'
+                },
+                s3: {
+                    title: 'We publish',
+                    desc: 'We connect your domain, test on phone and computer, and put it online.'
+                },
+                s4: {
+                    title: 'We keep it up to date',
+                    desc: 'We stay in charge of keeping it running and of the changes included in your plan.'
+                }
+            },
+            faq: {
+                title: 'Frequently asked questions',
+                q1: {
+                    q: 'How does the monthly payment work?',
+                    a: 'You pay a fixed fee each month for your website service: hosting, SSL certificate, maintenance and support. The amount and terms are written in the quote before we start.'
+                },
+                q2: {
+                    q: 'Can I use a domain I already own?',
+                    a: 'Yes. We connect your current domain, whether .com, .co or .com.co. If you do not have one yet, we help you choose and register it.'
+                },
+                q3: {
+                    q: 'I already have a website. Can you redesign it?',
+                    a: 'Yes. We review what you have, keep the content that works and propose a new version.'
+                },
+                q4: {
+                    q: 'What do I need to get started?',
+                    a: 'Your logo, some photos and a list of what you sell. If something is missing, we work it out with you during the design.'
+                },
+                q5: {
+                    q: 'Can I add a chatbot to my website?',
+                    a: 'Yes. The chatbot is quoted as an additional service and can answer on your website and on WhatsApp.'
+                }
+            },
+            cta: {
+                title: 'Tell us about your business',
+                desc: 'We will reply with the plan that suits you and its monthly fee',
+                btn: 'Request a quote'
+            }
+        },
+        androidApps: {
+            page: {
+                title: 'Android App Development in Colombia | PalmiSoft',
+                crumb: 'Android apps'
+            },
+            hero: {
+                title: 'Android app development for your business',
+                desc: 'We create the app your customers or your team carry on their phones: we design it, develop it, connect it to your systems and help you publish it on Google Play.',
+                cta: 'Get a quote for my app',
+                whatsapp: 'Message us on WhatsApp'
+            },
+            inc: {
+                title: 'Apps we can create',
+                desc: 'We start from a specific task your app must solve',
+                i1: {
+                    title: 'Orders and deliveries',
+                    desc: 'Your customers browse the catalog, order and follow their order status.'
+                },
+                i2: {
+                    title: 'Appointments and bookings',
+                    desc: 'A schedule available on the phone, with reminders for your customers.'
+                },
+                i3: {
+                    title: 'Field work',
+                    desc: 'Your team records visits, photos and location, even without a signal.'
+                },
+                i4: {
+                    title: 'Sales and inventory',
+                    desc: 'Check stock and record sales with data from your own system.'
+                },
+                i5: {
+                    title: 'Customer loyalty',
+                    desc: 'Points, promotions and notifications to bring your customers back.'
+                },
+                i6: {
+                    title: 'TVs and tablets',
+                    desc: 'Apps for other Android devices, such as service tablets and Android TV.'
+                }
+            },
+            steps: {
+                title: 'How we develop your app',
+                desc: 'You see progress on your phone before final delivery',
+                s1: {
+                    title: 'We define the scope',
+                    desc: 'We agree on what the first version will do and what can wait.'
+                },
+                s2: {
+                    title: 'We design the screens',
+                    desc: 'You review the whole flow before we start coding.'
+                },
+                s3: {
+                    title: 'We develop and test',
+                    desc: 'You install test versions on your phone and tell us what to adjust.'
+                },
+                s4: {
+                    title: 'We publish on Google Play',
+                    desc: 'We prepare the listing, the images and the store requirements.'
+                }
+            },
+            faq: {
+                title: 'Frequently asked questions',
+                q1: {
+                    q: 'How much does it cost to develop an Android app?',
+                    a: 'It depends on the screens, the users and the systems it connects to. We first define the scope with you and then give you a quote in Colombian pesos.'
+                },
+                q2: {
+                    q: 'What do I need to publish it on Google Play?',
+                    a: 'A Google Play developer account, which has a one-time registration fee charged by Google, and a privacy policy. We guide you to create the account in your company’s name.'
+                },
+                q3: {
+                    q: 'Can the app connect to my current system?',
+                    a: 'Yes, if your system allows data exchange. We check this when defining the scope and, if needed, we develop the connection service.'
+                },
+                q4: {
+                    q: 'An app or a website?',
+                    a: 'If you want to be found and contacted, start with a website. An app makes sense when the same people use it often, or when you need the camera, location, notifications or offline work.'
+                }
+            },
+            cta: {
+                title: 'What should your app solve?',
+                desc: 'Describe the task and we will tell you how we would approach it',
+                btn: 'Get a quote for my app'
+            }
+        },
+        customSoft: {
+            page: {
+                title: 'Custom Apps and Software in Colombia | PalmiSoft',
+                crumb: 'Custom applications'
+            },
+            hero: {
+                title: 'Custom software and applications for your business',
+                desc: 'When a generic program forces you to keep separate spreadsheets, we develop a web system that follows your processes, your rules and your reports.',
+                cta: 'Tell us your project',
+                whatsapp: 'Message us on WhatsApp'
+            },
+            inc: {
+                title: 'Systems we develop',
+                desc: 'Some starting points, which we adjust to the way you work',
+                i1: {
+                    title: 'Customer management',
+                    desc: 'Contacts, quotes and sales follow-up in one place.'
+                },
+                i2: {
+                    title: 'Inventory and orders',
+                    desc: 'Incoming, outgoing and current stock by warehouse or branch.'
+                },
+                i3: {
+                    title: 'Service orders',
+                    desc: 'Job assignment, statuses and evidence of the work done.'
+                },
+                i4: {
+                    title: 'Customer portals',
+                    desc: 'Your customers check documents, payments or requests on their own.'
+                },
+                i5: {
+                    title: 'Reports and dashboards',
+                    desc: 'Your business indicators, with data taken from your operation.'
+                },
+                i6: {
+                    title: 'System integration',
+                    desc: 'We connect programs that today force you to enter information twice.'
+                }
+            },
+            steps: {
+                title: 'How we work',
+                desc: 'We deliver in stages so you can start using the most important parts first',
+                s1: {
+                    title: 'We learn your process',
+                    desc: 'We look at how you work today and where time or information is lost.'
+                },
+                s2: {
+                    title: 'We propose and quote',
+                    desc: 'You receive the scope in stages, with the price of each one.'
+                },
+                s3: {
+                    title: 'We develop in deliveries',
+                    desc: 'You try each delivery with real data and we correct as we go.'
+                },
+                s4: {
+                    title: 'We train and support',
+                    desc: 'We support your team at launch and through later improvements.'
+                }
+            },
+            faq: {
+                title: 'Frequently asked questions',
+                q1: {
+                    q: 'When does custom software make sense?',
+                    a: 'When your process differs from what off-the-shelf programs offer, or when you pay for several and none of them talk to each other. If an existing solution works for you, we will tell you that too.'
+                },
+                q2: {
+                    q: 'How much does it cost?',
+                    a: 'It depends on the number of processes, users and integrations. We split it into stages and quote each one in Colombian pesos.'
+                },
+                q3: {
+                    q: 'Can I bring over the information I have in Excel?',
+                    a: 'Yes. We review your files, organize them and load them into the new system.'
+                },
+                q4: {
+                    q: 'Does it work on phones?',
+                    a: 'Yes. The web systems we develop run in the browser on a computer, tablet or phone. If you need an installed app, we also develop it for Android.'
+                }
+            },
+            cta: {
+                title: 'Tell us which process you want to improve',
+                desc: 'We review it with you and suggest where to start',
+                btn: 'Tell us your project'
+            }
         },
         chatbots: {
             page: {

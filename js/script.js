@@ -412,24 +412,52 @@ const PALMI_APPS = {
     }
 };
 
-let appInterest = null;       // { name, planKey } parsed from the URL
+// Services link to contacto.html?servicio=<key>&plan=<key>. `subject` is the #asunto option value.
+const PALMI_SERVICES = {
+    web: {
+        subject: 'paginas-web',
+        plans: {
+            esencial: 'webs.plans.p1.name',
+            negocio: 'webs.plans.p2.name',
+            tienda: 'webs.plans.p3.name'
+        }
+    },
+    android: { subject: 'apps-android', plans: {} },
+    medida: { subject: 'desarrollo', plans: {} },
+    chatbots: { subject: 'chatbots', plans: {} }
+};
+
+let appInterest = null;       // { name | nameKey, planKey, subject } parsed from the URL
 let appInterestMessage = '';  // last auto-filled message, to detect user edits
 
 function parseAppInterest() {
     const has = Object.prototype.hasOwnProperty;
     const params = new URLSearchParams(window.location.search);
     const appKey = params.get('app');
+    const serviceKey = params.get('servicio');
+    const planKey = params.get('plan');
+    if (serviceKey && has.call(PALMI_SERVICES, serviceKey)) {
+        const service = PALMI_SERVICES[serviceKey];
+        return {
+            nameKey: 'form.serviceInterest.' + serviceKey,
+            subject: service.subject,
+            planKey: planKey && has.call(service.plans, planKey) ? service.plans[planKey] : null
+        };
+    }
     if (!appKey || !has.call(PALMI_APPS, appKey)) return null;
     const app = PALMI_APPS[appKey];
-    const planKey = params.get('plan');
     return {
         name: app.name,
+        subject: 'aplicacion',
         planKey: planKey && has.call(app.plans, planKey) ? app.plans[planKey] : null
     };
 }
 
 function buildAppInterestMessage() {
     const plan = appInterest.planKey ? ' (' + _t(appInterest.planKey) + ')' : '';
+    if (appInterest.nameKey) {
+        return _t('form.serviceInterest.message').replace('{servicio}', _t(appInterest.nameKey)).replace('{plan}', plan);
+    }
     return _t('form.interest.message').replace('{app}', appInterest.name).replace('{plan}', plan);
 }
 
@@ -437,7 +465,16 @@ function applyAppInterest() {
     const banner = document.getElementById('app-interest');
     if (!appInterest || !banner) return;
 
-    document.getElementById('app-interest-name').textContent = appInterest.name;
+    const nameEl = document.getElementById('app-interest-name');
+    if (appInterest.nameKey) {
+        const labelEl = document.getElementById('app-interest-label');
+        labelEl.setAttribute('data-i18n', 'form.serviceInterest.label');
+        labelEl.textContent = _t('form.serviceInterest.label');
+        nameEl.setAttribute('data-i18n', appInterest.nameKey);
+        nameEl.textContent = _t(appInterest.nameKey);
+    } else {
+        nameEl.textContent = appInterest.name;
+    }
     const planEl = document.getElementById('app-interest-plan');
     if (appInterest.planKey) {
         planEl.setAttribute('data-i18n', appInterest.planKey);  // re-translated by PalmiI18n.apply()
@@ -446,7 +483,7 @@ function applyAppInterest() {
     }
     banner.hidden = false;
 
-    document.getElementById('asunto').value = 'aplicacion';
+    document.getElementById('asunto').value = appInterest.subject;
     const mensaje = document.getElementById('mensaje');
     if (!mensaje.value.trim() || mensaje.value === appInterestMessage) {
         appInterestMessage = buildAppInterestMessage();
@@ -456,10 +493,11 @@ function applyAppInterest() {
 
 // Suffix for the EmailJS subject, always in Spanish for the PalmiSoft inbox
 function getAppInterestSubject(asuntoValue) {
-    if (!appInterest || asuntoValue !== 'aplicacion') return '';
+    if (!appInterest || asuntoValue !== appInterest.subject) return '';
     const planName = appInterest.planKey && window.PalmiI18n
         ? window.PalmiI18n._get('es', appInterest.planKey)
         : '';
+    if (appInterest.nameKey) return planName ? ': ' + planName : '';
     return ': ' + appInterest.name + (planName ? ' - ' + planName : '');
 }
 
