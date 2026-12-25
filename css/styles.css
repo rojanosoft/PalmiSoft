@@ -275,6 +275,71 @@ a:hover {
     background: var(--primary-dark);
 }
 
+.nav-dropdown {
+    position: relative;
+}
+
+.nav-caret {
+    font-size: 0.65rem;
+    margin-left: 0.15rem;
+}
+
+.nav-submenu {
+    list-style: none;
+}
+
+.nav-link.nav-sublink::after {
+    display: none;
+}
+
+.nav-link.nav-sublink:hover,
+.nav-link.nav-sublink.active {
+    color: var(--primary-color);
+}
+
+@media (min-width: 769px) {
+    .nav-submenu {
+        position: absolute;
+        top: 100%;
+        left: -1rem;
+        min-width: 230px;
+        padding: 0.5rem 0;
+        background: var(--white);
+        border: 1px solid var(--gray-lighter);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-lg);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity var(--transition-fast), visibility var(--transition-fast);
+    }
+
+    .nav-dropdown > .nav-link {
+        display: block;
+        white-space: nowrap;
+    }
+
+    .nav-dropdown:hover .nav-submenu,
+    .nav-dropdown:focus-within .nav-submenu {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-link.nav-sublink {
+        display: block;
+        padding: 0.6rem 1rem;
+    }
+
+    .nav-link.nav-sublink:hover {
+        background: var(--light);
+    }
+}
+
+@media (min-width: 769px) and (max-width: 960px) {
+    .nav-menu {
+        gap: 1.1rem;
+    }
+}
+
 .mobile-menu-toggle {
     display: none;
     flex-direction: column;
@@ -770,7 +835,6 @@ a:hover {
     color: var(--white);
     padding: var(--spacing-xl) 0;
     text-align: center;
-    margin-top: 73px;
 }
 
 .page-title {
@@ -1235,9 +1299,37 @@ a:hover {
         height: calc(100vh - 73px);
         background: var(--white);
         flex-direction: column;
+        gap: 1rem;
         padding: var(--spacing-md);
+        overflow-y: auto;
         transition: left var(--transition-base);
     }
+
+    .nav-dropdown {
+        text-align: center;
+    }
+
+    .nav-dropdown .nav-caret {
+        display: none;
+    }
+
+    .nav-submenu {
+        margin-top: 0.5rem;
+        padding: 0.25rem 1.5rem;
+        background: var(--light);
+        border-radius: var(--radius-md);
+    }
+
+    .nav-link.nav-sublink {
+        display: block;
+        padding: 0.6rem 0;
+        color: var(--secondary-dark);
+    }
+
+    .nav-link.nav-sublink.active {
+        color: var(--primary-color);
+    }
+
     
     .nav-menu.active {
         left: 0;
@@ -1726,7 +1818,6 @@ a:hover {
 
 /* ============= APP DETAIL HERO ============= */
 .app-hero {
-    margin-top: 73px;
     padding: var(--spacing-lg) 0 var(--spacing-xl);
     background: linear-gradient(180deg, var(--light), var(--white));
 }
@@ -1789,6 +1880,10 @@ a:hover {
 }
 
 @media (max-width: 768px) {
+    .app-hero {
+        padding: var(--spacing-md) 0 var(--spacing-lg);
+    }
+
     .app-hero-content {
         grid-template-columns: 1fr;
         gap: var(--spacing-lg);

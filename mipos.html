@@ -38,7 +38,7 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
 
-    <link rel="stylesheet" href="css/styles.css?v=20261224">
+    <link rel="stylesheet" href="css/styles.css?v=20261225">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- ===== JSON-LD STRUCTURED DATA ===== -->
@@ -135,7 +135,15 @@
                     </button>
                     <ul class="nav-menu">
                         <li><a href="index.html" class="nav-link" data-i18n="nav.home">Inicio</a></li>
-                        <li><a href="index.html#servicios" class="nav-link" data-i18n="nav.services">Servicios</a></li>
+                        <li class="nav-dropdown">
+                            <a href="index.html#servicios" class="nav-link"><span data-i18n="nav.services">Servicios</span> <i class="fas fa-chevron-down nav-caret" aria-hidden="true"></i></a>
+                            <ul class="nav-submenu">
+                                <li><a href="paginas-web.html" class="nav-link nav-sublink" data-i18n="nav.web">Páginas web</a></li>
+                                <li><a href="apps-android.html" class="nav-link nav-sublink" data-i18n="nav.android">Apps Android</a></li>
+                                <li><a href="software-a-la-medida.html" class="nav-link nav-sublink" data-i18n="nav.custom">Software a la medida</a></li>
+                                <li><a href="chatbots.html" class="nav-link nav-sublink" data-i18n="nav.chatbots">ChatBots</a></li>
+                            </ul>
+                        </li>
                         <li><a href="index.html#tecnologias" class="nav-link" data-i18n="nav.technologies">Tecnologías</a></li>
                         <li><a href="aplicaciones.html" class="nav-link active" data-i18n="nav.apps">Aplicaciones</a></li>
                         <li><a href="contacto.html" class="nav-link btn-contact" data-i18n="nav.contact">Contacto</a></li>
@@ -620,7 +628,7 @@
         <span class="whatsapp-tooltip" data-i18n="whatsapp.tooltip">¡Chatea con nosotros!</span>
     </a>-->
 
-    <script src="js/i18n.js?v=20261224"></script>
-    <script src="js/script.js?v=20261224"></script>
+    <script src="js/i18n.js?v=20261225"></script>
+    <script src="js/script.js?v=20261225"></script>
 </body>
 </html>

@@ -10,6 +10,10 @@ const translations = {
         nav: {
             home: 'Inicio',
             services: 'Servicios',
+            web: 'Páginas web',
+            android: 'Apps Android',
+            custom: 'Software a la medida',
+            chatbots: 'ChatBots',
             technologies: 'Tecnologías',
             apps: 'Aplicaciones',
             contact: 'Contacto'
@@ -996,6 +1000,10 @@ const translations = {
         nav: {
             home: 'Home',
             services: 'Services',
+            web: 'Websites',
+            android: 'Android apps',
+            custom: 'Custom software',
+            chatbots: 'ChatBots',
             technologies: 'Technologies',
             apps: 'Apps',
             contact: 'Contact'

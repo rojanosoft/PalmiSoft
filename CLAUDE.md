@@ -50,6 +50,6 @@ Mobile nav toggle, smooth anchor scrolling, navbar scroll state, `IntersectionOb
 - Use the CSS custom properties in `:root` of `styles.css` (colors, `--spacing-*`, `--transition-*`, radii, shadows) instead of hardcoded values. Responsive breakpoints are `768px` (nav collapses) and `480px`.
 - Section headers: `/* ============= NAME ============= */` in CSS and `// ============= NAME =============` in JS.
 - Classes use component-scoped kebab-case (`.service-card`, `.nav-link`).
-- Secondary pages link back with `index.html#servicios` etc. The active nav item is set by hand in each page's HTML, not by JS. Nav, footer and the WhatsApp floating button (`.whatsapp-btn`) are duplicated in every page, so apply a change to one of them in all pages.
+- Secondary pages link back with `index.html#servicios` etc. "Servicios" is a dropdown (`.nav-dropdown` > `.nav-submenu`) that lists the service pages; add new service pages there. The active nav item is set by hand in each page's HTML, not by JS. Nav, footer and the WhatsApp floating button (`.whatsapp-btn`) are duplicated in every page, so apply a change to one of them in all pages.
 - Logos in `img/`: `Logo3.png` (icon + text: nav, and footer inverted with `filter: brightness(0) invert(1)`), `Logo2.png` (icon only: About section), `PalmiSoft.svg` for new scalable uses.
 - Font Awesome 6.4 comes from CDN. No web fonts (system font stack).
