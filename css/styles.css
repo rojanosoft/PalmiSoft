@@ -1236,12 +1236,12 @@ a:hover {
         background: var(--white);
         flex-direction: column;
         padding: var(--spacing-md);
-        box-shadow: var(--shadow-lg);
         transition: left var(--transition-base);
     }
     
     .nav-menu.active {
         left: 0;
+        box-shadow: var(--shadow-lg);
     }
     
     /* Layout */
@@ -2830,5 +2830,22 @@ h3.app-card-category {
 @media (max-width: 480px) {
     .process-list {
         grid-template-columns: 1fr;
+    }
+}
+
+/* ============= NARROW PHONES ============= */
+@media (max-width: 480px) {
+    .contact-wrapper {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .privacy-title {
+        font-size: 1.1rem;
+    }
+
+    .contact-text a,
+    .contact-box a,
+    .privacy-content {
+        overflow-wrap: anywhere;
     }
 }
