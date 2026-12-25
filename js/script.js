@@ -418,8 +418,9 @@ const PALMI_SERVICES = {
         subject: 'paginas-web',
         plans: {
             esencial: 'webs.plans.p1.name',
-            negocio: 'webs.plans.p2.name',
-            tienda: 'webs.plans.p3.name'
+            pro: 'webs.plans.p2.name',
+            business: 'webs.plans.p3.name',
+            negocio: 'webs.plans.p4.name'
         }
     },
     android: { subject: 'apps-android', plans: {} },

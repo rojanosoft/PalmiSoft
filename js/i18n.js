@@ -88,7 +88,7 @@ const translations = {
             },
             s6: {
                 title: 'Páginas Web con Pago Mensual',
-                desc: 'Diseñamos, publicamos y mantenemos la página de tu negocio por una cuota mensual en pesos colombianos.',
+                desc: 'Diseñamos, publicamos y mantenemos la página de tu negocio desde $99.900 al mes.',
                 f1: 'Diseño con tu marca',
                 f2: 'Alojamiento y certificado SSL',
                 f3: 'Contacto por WhatsApp',
@@ -423,12 +423,12 @@ const translations = {
                 }
             },
             plans: {
-                title: 'Planes de páginas web',
-                desc: 'Elige el punto de partida. Confirmamos la mensualidad según lo que necesita tu negocio.',
+                title: 'Planes y precios de páginas web',
+                desc: 'Elige el plan que mejor se adapta a tu negocio',
                 featured: 'Recomendado',
-                price: 'Pago mensual',
-                cta: 'Cotizar este plan',
-                note: 'Las mensualidades se cotizan en pesos colombianos (COP).',
+                month: '/mes',
+                cta: 'Me interesa',
+                note: 'Precios mensuales en pesos colombianos (COP).',
                 p1: {
                     name: 'Plan Esencial',
                     desc: 'Para mostrar tu negocio y recibir mensajes.',
@@ -438,19 +438,26 @@ const translations = {
                     f4: 'Ubicación en el mapa y redes sociales'
                 },
                 p2: {
-                    name: 'Plan Negocio',
+                    name: 'Plan Pro',
                     desc: 'Para explicar tus servicios y aparecer en buscadores.',
                     f1: 'Todo lo del Plan Esencial',
                     f2: 'Varias páginas, una por servicio',
-                    f3: 'Blog para publicar novedades',
-                    f4: 'Configuración SEO por página',
-                    f5: 'Estadísticas de visitas'
+                    f3: 'Configuración SEO por página',
+                    f4: 'Estadísticas de visitas'
                 },
                 p3: {
-                    name: 'Plan Tienda',
-                    desc: 'Para vender tus productos en línea.',
-                    f1: 'Todo lo del Plan Negocio',
-                    f2: 'Catálogo de productos y carrito',
+                    name: 'Plan Business',
+                    desc: 'Para mostrar tus productos y publicar contenido.',
+                    f1: 'Todo lo del Plan Pro',
+                    f2: 'Catálogo de productos',
+                    f3: 'Pedidos por WhatsApp',
+                    f4: 'Blog para publicar novedades'
+                },
+                p4: {
+                    name: 'Plan Negocio',
+                    desc: 'Para vender y cobrar en línea.',
+                    f1: 'Todo lo del Plan Business',
+                    f2: 'Tienda en línea con carrito',
                     f3: 'Integración con pasarela de pagos',
                     f4: 'Pedidos con aviso a tu correo'
                 }
@@ -479,7 +486,11 @@ const translations = {
                 title: 'Preguntas frecuentes',
                 q1: {
                     q: '¿Cómo funciona el pago mensual?',
-                    a: 'Pagas una cuota fija cada mes por el servicio de tu página: alojamiento, certificado SSL, mantenimiento y soporte. El valor y las condiciones quedan escritos en la cotización antes de empezar.'
+                    a: 'Pagas una cuota fija cada mes por el servicio de tu página: alojamiento, certificado SSL, mantenimiento y soporte. Las condiciones quedan escritas antes de empezar.'
+                },
+                q6: {
+                    q: '¿Cuánto cuesta una página web con pago mensual?',
+                    a: 'El Plan Esencial cuesta $99.900 al mes, el Plan Pro $199.900, el Plan Business $349.900 y el Plan Negocio $499.900. Los valores están en pesos colombianos.'
                 },
                 q2: {
                     q: '¿Puedo usar un dominio que ya tengo?',
@@ -500,7 +511,7 @@ const translations = {
             },
             cta: {
                 title: 'Cuéntanos qué negocio tienes',
-                desc: 'Te respondemos con el plan que te conviene y su valor mensual',
+                desc: 'Te ayudamos a elegir el plan que te conviene',
                 btn: 'Solicitar cotización'
             }
         },
@@ -1053,7 +1064,7 @@ const translations = {
             },
             s6: {
                 title: 'Monthly-Payment Websites',
-                desc: 'We design, publish and maintain your business website for a monthly fee in Colombian pesos.',
+                desc: 'We design, publish and maintain your business website from $99,900 COP per month.',
                 f1: 'Design with your brand',
                 f2: 'Hosting and SSL certificate',
                 f3: 'WhatsApp contact',
@@ -1388,14 +1399,14 @@ const translations = {
                 }
             },
             plans: {
-                title: 'Website plans',
-                desc: 'Choose a starting point. We confirm the monthly fee based on what your business needs.',
+                title: 'Website plans and pricing',
+                desc: 'Choose the plan that best fits your business',
                 featured: 'Recommended',
-                price: 'Monthly payment',
-                cta: 'Get a quote for this plan',
-                note: 'Monthly fees are quoted in Colombian pesos (COP).',
+                month: '/month',
+                cta: 'I\'m interested',
+                note: 'Monthly prices in Colombian pesos (COP).',
                 p1: {
-                    name: 'Essential Plan',
+                    name: 'Esencial Plan',
                     desc: 'To present your business and receive messages.',
                     f1: 'One page with your main sections',
                     f2: 'WhatsApp button and form',
@@ -1403,19 +1414,26 @@ const translations = {
                     f4: 'Map location and social media'
                 },
                 p2: {
-                    name: 'Business Plan',
+                    name: 'Pro Plan',
                     desc: 'To explain your services and appear in search engines.',
-                    f1: 'Everything in the Essential Plan',
+                    f1: 'Everything in the Esencial Plan',
                     f2: 'Several pages, one per service',
-                    f3: 'Blog for your news',
-                    f4: 'SEO setup for each page',
-                    f5: 'Visitor statistics'
+                    f3: 'SEO setup for each page',
+                    f4: 'Visitor statistics'
                 },
                 p3: {
-                    name: 'Store Plan',
-                    desc: 'To sell your products online.',
+                    name: 'Business Plan',
+                    desc: 'To show your products and publish content.',
+                    f1: 'Everything in the Pro Plan',
+                    f2: 'Product catalog',
+                    f3: 'Orders through WhatsApp',
+                    f4: 'Blog for your news'
+                },
+                p4: {
+                    name: 'Negocio Plan',
+                    desc: 'To sell and get paid online.',
                     f1: 'Everything in the Business Plan',
-                    f2: 'Product catalog and cart',
+                    f2: 'Online store with cart',
                     f3: 'Payment gateway integration',
                     f4: 'Orders with a notice to your email'
                 }
@@ -1444,7 +1462,11 @@ const translations = {
                 title: 'Frequently asked questions',
                 q1: {
                     q: 'How does the monthly payment work?',
-                    a: 'You pay a fixed fee each month for your website service: hosting, SSL certificate, maintenance and support. The amount and terms are written in the quote before we start.'
+                    a: 'You pay a fixed fee each month for your website service: hosting, SSL certificate, maintenance and support. The terms are put in writing before we start.'
+                },
+                q6: {
+                    q: 'How much does a monthly-payment website cost?',
+                    a: 'The Esencial Plan costs $99,900 per month, the Pro Plan $199,900, the Business Plan $349,900 and the Negocio Plan $499,900. Amounts are in Colombian pesos.'
                 },
                 q2: {
                     q: 'Can I use a domain I already own?',
@@ -1465,7 +1487,7 @@ const translations = {
             },
             cta: {
                 title: 'Tell us about your business',
-                desc: 'We will reply with the plan that suits you and its monthly fee',
+                desc: 'We will help you choose the plan that suits you',
                 btn: 'Request a quote'
             }
         },
