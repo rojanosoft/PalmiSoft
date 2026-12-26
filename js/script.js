@@ -22,6 +22,25 @@ function _t(key) {
     return (window.PalmiI18n || { t: function(k) { return k; } }).t(key);
 }
 
+// ============= ANALYTICS EVENTS (GOOGLE TAG MANAGER) =============
+// Never send personal data (name, email, phone, message) to dataLayer.
+function trackEvent(name, params) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: name }, params));
+}
+
+// whatsapp_click: any link to wa.me, with the part of the page where it was clicked
+document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href^="https://wa.me/"]');
+    if (!link) return;
+    let location = 'content';
+    if (link.closest('.footer')) location = 'footer';
+    else if (link.classList.contains('whatsapp-btn')) location = 'floating_button';
+    else if (link.closest('.app-hero')) location = 'hero';
+    else if (link.closest('.contact-info')) location = 'contact_info';
+    trackEvent('whatsapp_click', { click_location: location });
+});
+
 // ============= SIMPLE MATH CAPTCHA =============
 let captchaAnswer = null;
 
@@ -244,6 +263,10 @@ if (contactForm) {
                 message:    mensaje.value.trim(),
                 to_email:   'contacto@palmisoft.com.co'
             }).then(function () {
+                trackEvent('generate_lead', {
+                    lead_subject: asunto.value,
+                    lead_plan: (appInterest && appInterest.subject === asunto.value && appInterest.plan) || 'none'
+                });
                 // Éxito: ocultar formulario y mostrar mensaje de éxito
                 contactForm.style.display = 'none';
                 successMessage.style.display = 'block';
@@ -428,7 +451,7 @@ const PALMI_SERVICES = {
     chatbots: { subject: 'chatbots', plans: {} }
 };
 
-let appInterest = null;       // { name | nameKey, planKey, subject } parsed from the URL
+let appInterest = null;       // { name | nameKey, planKey, plan, subject } parsed from the URL
 let appInterestMessage = '';  // last auto-filled message, to detect user edits
 
 function parseAppInterest() {
@@ -442,7 +465,8 @@ function parseAppInterest() {
         return {
             nameKey: 'form.serviceInterest.' + serviceKey,
             subject: service.subject,
-            planKey: planKey && has.call(service.plans, planKey) ? service.plans[planKey] : null
+            planKey: planKey && has.call(service.plans, planKey) ? service.plans[planKey] : null,
+            plan: planKey && has.call(service.plans, planKey) ? planKey : null
         };
     }
     if (!appKey || !has.call(PALMI_APPS, appKey)) return null;
@@ -450,7 +474,8 @@ function parseAppInterest() {
     return {
         name: app.name,
         subject: 'aplicacion',
-        planKey: planKey && has.call(app.plans, planKey) ? app.plans[planKey] : null
+        planKey: planKey && has.call(app.plans, planKey) ? app.plans[planKey] : null,
+        plan: planKey && has.call(app.plans, planKey) ? appKey + '_' + planKey : null
     };
 }
 

@@ -44,6 +44,10 @@ In `script.js`, get runtime strings (validation errors, captcha text) through `_
 
 Mobile nav toggle, smooth anchor scrolling, navbar scroll state, `IntersectionObserver` reveal animations for `.service-card`, `.tech-category`, `.about-content` (to animate a new component, give it one of these classes or extend the selector), and stat counters. Each block is guarded by an element-existence check because the same script runs on every page.
 
+### Analytics (Google Tag Manager)
+
+Container `GTM-PJSLQ9L8` is in every page: script in `<head>`, `<noscript>` right after `<body>`. Add both to new pages. `trackEvent()` in `script.js` pushes to `dataLayer`: `generate_lead` (after a successful EmailJS send; params `lead_subject`, `lead_plan`) and `whatsapp_click` (any `wa.me` link; param `click_location`). Renaming them breaks the triggers configured in Tag Manager. Never push personal data.
+
 ## Conventions
 
 - All copy is in Colombian Spanish, with an English translation in `i18n.js`.
