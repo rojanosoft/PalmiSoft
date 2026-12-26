@@ -521,6 +521,10 @@ const translations = {
                 q5: {
                     q: '¿Puedo agregar un chatbot a mi página?',
                     a: 'Sí. El chatbot se cotiza como un servicio adicional y puede atender en tu página y en WhatsApp.'
+                },
+                q7: {
+                    q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
                 }
             },
             cta: {
@@ -605,6 +609,10 @@ const translations = {
                 q4: {
                     q: '¿Una app o una página web?',
                     a: 'Si quieres que te encuentren y te escriban, empieza por una página web. Una app conviene cuando las mismas personas la usan seguido, o cuando necesitas cámara, ubicación, notificaciones o trabajo sin conexión.'
+                },
+                q5: {
+                    q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
                 }
             },
             cta: {
@@ -689,6 +697,10 @@ const translations = {
                 q4: {
                     q: '¿Funciona en el celular?',
                     a: 'Sí. Los sistemas web que desarrollamos se usan desde el navegador del computador, la tableta o el celular. Si necesitas una app instalada, también la desarrollamos para Android.'
+                },
+                q5: {
+                    q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
                 }
             },
             cta: {
@@ -737,6 +749,14 @@ const translations = {
                 u3: { title: 'Soporte Técnico', desc: 'Mesa de ayuda automatizada, diagnóstico inicial de problemas y escalamiento inteligente a tu equipo.' },
                 u4: { title: 'Sector Educativo', desc: 'Orientación a estudiantes, información de programas, procesos de inscripción y soporte administrativo.' }
             },
+            faq: {
+                title: 'Preguntas frecuentes sobre chatbots',
+                q1: { q: '¿Cuánto cuesta un chatbot para WhatsApp?', a: 'Depende de las conversaciones que deba resolver y de los sistemas con los que se conecte. Te cotizamos el desarrollo en pesos colombianos. Aparte, WhatsApp cobra los mensajes de su plataforma según el tipo y el país.' },
+                q2: { q: '¿Puede pasar la conversación a una persona?', a: 'Sí. Definimos contigo en qué casos el chatbot debe entregar la conversación a alguien de tu equipo.' },
+                q3: { q: '¿Funciona en mi página web y en WhatsApp?', a: 'Sí. Puede atender en tu sitio web, en WhatsApp, en Telegram y en otros canales.' },
+                q4: { q: '¿Qué necesito para empezar?', a: 'Las preguntas que más te hacen tus clientes, sus respuestas y el número de WhatsApp que vas a usar. Con eso definimos la primera versión.' },
+                q5: { q: '¿Atienden negocios de Palmira, Cali y otras ciudades?', a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.' }
+            },
             cta: {
                 title: '¿Listo para automatizar tu atención al cliente?',
                 desc: 'Conversemos sobre cómo un chatbot personalizado puede transformar la experiencia de tus clientes y mejorar la eficiencia de tu negocio',
@@ -746,15 +766,23 @@ const translations = {
         blog: {
             page: {
                 title: 'Blog',
-                subtitle: 'Guías y consejos sobre software POS y tecnología para hacer crecer tu negocio',
+                subtitle: 'Guías sobre páginas web, apps, chatbots, software a la medida y sistemas POS para tu negocio',
                 crumb: 'Blog',
-                pagetitle: 'Blog | Guías sobre software POS y tecnología - PalmiSoft'
+                pagetitle: 'Blog | Páginas web, apps, chatbots y sistemas POS - PalmiSoft'
             },
             readMore: 'Leer artículo',
             minRead: 'min de lectura',
             toc: 'Contenido',
             related: 'Artículos relacionados',
             langNote: '',
+            section: { title: 'Guías para decidir mejor', desc: 'Precios, comparaciones y preguntas que conviene hacer antes de contratar', all: 'Ver todos los artículos' },
+            ctas: {
+                web: { title: '¿Necesitas una página web para tu negocio?', desc: 'Planes con pago mensual desde $99.900, con diseño, alojamiento, certificado SSL y soporte.', btn: 'Ver planes' },
+                app: { title: '¿Tienes una idea para una app?', desc: 'Cuéntanos qué tarea debe resolver. Definimos el alcance contigo y te cotizamos en pesos.', btn: 'Conocer el servicio' },
+                custom: { title: '¿Un proceso de tu empresa necesita orden?', desc: 'Lo revisamos contigo y te proponemos por dónde empezar, por etapas.', btn: 'Conocer el servicio' },
+                bot: { title: '¿Quieres un chatbot para tu WhatsApp?', desc: 'Definimos contigo qué preguntas automatizar primero y cuándo debe responder una persona.', btn: 'Conocer el servicio' },
+                all: { title: '¿No sabes por dónde empezar?', desc: 'Cuéntanos qué necesita tu negocio y te decimos qué solución te sirve.', btn: 'Ver servicios' }
+            },
             cta: {
                 title: '¿Buscas un software POS sencillo para tu negocio?',
                 desc: 'miPOS es un punto de venta 100% web con inventario, dashboard de ventas y manejo de mesas. Planes desde $25.000 al mes.',
@@ -807,7 +835,7 @@ const translations = {
             }
         },
         mipos: {
-            pagetitle: 'Software POS Web en Colombia | miPOS - PalmiSoft',
+            pagetitle: 'Sistema POS en Colombia | Software POS web miPOS - PalmiSoft',
             crumb: 'miPOS',
             hero: {
                 title: 'Software de punto de venta (POS) 100% web para tu negocio',
@@ -1511,6 +1539,10 @@ const translations = {
                 q5: {
                     q: 'Can I add a chatbot to my website?',
                     a: 'Yes. The chatbot is quoted as an additional service and can answer on your website and on WhatsApp.'
+                },
+                q7: {
+                    q: 'Do you serve businesses in Palmira, Cali and other cities?',
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
                 }
             },
             cta: {
@@ -1595,6 +1627,10 @@ const translations = {
                 q4: {
                     q: 'An app or a website?',
                     a: 'If you want to be found and contacted, start with a website. An app makes sense when the same people use it often, or when you need the camera, location, notifications or offline work.'
+                },
+                q5: {
+                    q: 'Do you serve businesses in Palmira, Cali and other cities?',
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
                 }
             },
             cta: {
@@ -1679,6 +1715,10 @@ const translations = {
                 q4: {
                     q: 'Does it work on phones?',
                     a: 'Yes. The web systems we develop run in the browser on a computer, tablet or phone. If you need an installed app, we also develop it for Android.'
+                },
+                q5: {
+                    q: 'Do you serve businesses in Palmira, Cali and other cities?',
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
                 }
             },
             cta: {
@@ -1727,6 +1767,14 @@ const translations = {
                 u3: { title: 'Technical Support', desc: 'Automated help desk, initial problem diagnosis and intelligent escalation to your team.' },
                 u4: { title: 'Education Sector', desc: 'Student guidance, program information, enrollment processes and administrative support.' }
             },
+            faq: {
+                title: 'Frequently asked questions about chatbots',
+                q1: { q: 'How much does a WhatsApp chatbot cost?', a: 'It depends on the conversations it must handle and the systems it connects to. We quote the development in Colombian pesos. Separately, WhatsApp charges for messages on its platform by type and country.' },
+                q2: { q: 'Can it hand the conversation over to a person?', a: 'Yes. We define with you when the chatbot should pass the conversation to someone on your team.' },
+                q3: { q: 'Does it work on my website and on WhatsApp?', a: 'Yes. It can serve customers on your website, WhatsApp, Telegram and other channels.' },
+                q4: { q: 'What do I need to get started?', a: 'The questions your customers ask most, their answers and the WhatsApp number you will use. With that we define the first version.' },
+                q5: { q: 'Do you serve businesses in Palmira, Cali and other cities?', a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.' }
+            },
             cta: {
                 title: 'Ready to Automate Your Customer Service?',
                 desc: "Let's talk about how a custom chatbot can transform your customers' experience and improve your business efficiency",
@@ -1736,15 +1784,23 @@ const translations = {
         blog: {
             page: {
                 title: 'Blog',
-                subtitle: 'Guides and tips on POS software and technology to grow your business',
+                subtitle: 'Guides on websites, apps, chatbots, custom software and POS systems for your business',
                 crumb: 'Blog',
-                pagetitle: 'Blog | POS software and technology guides - PalmiSoft'
+                pagetitle: 'Blog | Websites, apps, chatbots and POS systems - PalmiSoft'
             },
             readMore: 'Read article',
             minRead: 'min read',
             toc: 'Contents',
             related: 'Related articles',
             langNote: 'This article is available in Spanish only.',
+            section: { title: 'Guides to help you decide', desc: 'Prices, comparisons and questions worth asking before you hire', all: 'See all articles' },
+            ctas: {
+                web: { title: 'Need a website for your business?', desc: 'Monthly plans from $99.900 COP, including design, hosting, SSL certificate and support.', btn: 'See plans' },
+                app: { title: 'Have an idea for an app?', desc: 'Tell us what task it should solve. We define the scope with you and quote it in Colombian pesos.', btn: 'See the service' },
+                custom: { title: 'Does a process in your company need order?', desc: 'We review it with you and suggest where to start, in stages.', btn: 'See the service' },
+                bot: { title: 'Want a chatbot for your WhatsApp?', desc: 'We define with you which questions to automate first and when a person should answer.', btn: 'See the service' },
+                all: { title: 'Not sure where to start?', desc: 'Tell us what your business needs and we\'ll tell you which solution fits.', btn: 'See services' }
+            },
             cta: {
                 title: 'Looking for simple POS software for your business?',
                 desc: 'miPOS is a 100% web point of sale with inventory, sales dashboard and table management. Plans from $25.000 per month.',
