@@ -46,7 +46,7 @@ Mobile nav toggle, smooth anchor scrolling, navbar scroll state, `IntersectionOb
 
 ### Analytics (Google Tag Manager)
 
-Container `GTM-PJSLQ9L8` is in every page: script in `<head>`, `<noscript>` right after `<body>`. Add both to new pages. `trackEvent()` in `script.js` pushes to `dataLayer`: `generate_lead` (after a successful EmailJS send; params `lead_subject`, `lead_plan`) and `whatsapp_click` (any `wa.me` link; param `click_location`). Renaming them breaks the triggers configured in Tag Manager. Never push personal data.
+Container `GTM-PVTMDZGB` is in every page: script in `<head>`, `<noscript>` right after `<body>`. Add both to new pages. `trackEvent()` in `script.js` pushes to `dataLayer`: `generate_lead` (after a successful EmailJS send; params `lead_subject`, `lead_plan`) and `whatsapp_click` (any `wa.me` link; param `click_location`). Renaming them breaks the triggers configured in Tag Manager. Never push personal data.
 
 ## Conventions
 
