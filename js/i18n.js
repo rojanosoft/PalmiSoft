@@ -524,7 +524,7 @@ const translations = {
                 },
                 q7: {
                     q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
-                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia.'
                 }
             },
             cta: {
@@ -612,7 +612,7 @@ const translations = {
                 },
                 q5: {
                     q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
-                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia.'
                 }
             },
             cta: {
@@ -700,7 +700,7 @@ const translations = {
                 },
                 q5: {
                     q: '¿Atienden negocios de Palmira, Cali y otras ciudades?',
-                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.'
+                    a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia.'
                 }
             },
             cta: {
@@ -755,7 +755,7 @@ const translations = {
                 q2: { q: '¿Puede pasar la conversación a una persona?', a: 'Sí. Definimos contigo en qué casos el chatbot debe entregar la conversación a alguien de tu equipo.' },
                 q3: { q: '¿Funciona en mi página web y en WhatsApp?', a: 'Sí. Puede atender en tu sitio web, en WhatsApp, en Telegram y en otros canales.' },
                 q4: { q: '¿Qué necesito para empezar?', a: 'Las preguntas que más te hacen tus clientes, sus respuestas y el número de WhatsApp que vas a usar. Con eso definimos la primera versión.' },
-                q5: { q: '¿Atienden negocios de Palmira, Cali y otras ciudades?', a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia. No tenemos local abierto al público.' }
+                q5: { q: '¿Atienden negocios de Palmira, Cali y otras ciudades?', a: 'Sí. Estamos en Palmira, Valle del Cauca, y atendemos de forma virtual a negocios de Cali y de cualquier ciudad de Colombia.' }
             },
             cta: {
                 title: '¿Listo para automatizar tu atención al cliente?',
@@ -777,6 +777,7 @@ const translations = {
             langNote: '',
             section: { title: 'Guías para decidir mejor', desc: 'Precios, comparaciones y preguntas que conviene hacer antes de contratar', all: 'Ver todos los artículos' },
             ctas: {
+                screen: { title: '¿', desc: 'Q', btn: 'u' },
                 web: { title: '¿Necesitas una página web para tu negocio?', desc: 'Planes con pago mensual desde $99.900, con diseño, alojamiento, certificado SSL y soporte.', btn: 'Ver planes' },
                 app: { title: '¿Tienes una idea para una app?', desc: 'Cuéntanos qué tarea debe resolver. Definimos el alcance contigo y te cotizamos en pesos.', btn: 'Conocer el servicio' },
                 custom: { title: '¿Un proceso de tu empresa necesita orden?', desc: 'Lo revisamos contigo y te proponemos por dónde empezar, por etapas.', btn: 'Conocer el servicio' },
@@ -937,7 +938,7 @@ const translations = {
             }
         },
         mipantalla: {
-            pagetitle: 'Software para Pantallas Publicitarias | miPantalla - PalmiSoft',
+            pagetitle: 'Pantallas Publicitarias y Menú Digital en TV | miPantalla',
             crumb: 'miPantalla',
             hero: {
                 title: 'Software para gestionar las pantallas publicitarias de tu negocio',
@@ -1015,6 +1016,7 @@ const translations = {
                 q7: { q: '¿Cuánto cuesta miPantalla?', a: 'Escríbenos desde el formulario de contacto y te compartimos los planes disponibles según la cantidad de pantallas de tu negocio. También puedes solicitar una demostración sin compromiso.' },
                 q8: { q: '¿miPantalla funciona en mi ciudad?', a: 'Sí. miPantalla se gestiona desde la nube, así que funciona en cualquier ciudad de Colombia donde tu pantalla tenga conexión a internet: Palmira, Cali, Bogotá, Medellín, Barranquilla o donde esté tu negocio.' }
             },
+            blogSection: { title: 'Aprende más sobre pantallas publicitarias', desc: 'Guías para usar el televisor de tu negocio y vender más en el local' },
             cta: {
                 title: '¿Listo para encender tu publicidad?',
                 desc: 'Solicita una demostración de miPantalla y te ayudamos a configurar tu primera pantalla',
@@ -1542,7 +1544,7 @@ const translations = {
                 },
                 q7: {
                     q: 'Do you serve businesses in Palmira, Cali and other cities?',
-                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online.'
                 }
             },
             cta: {
@@ -1630,7 +1632,7 @@ const translations = {
                 },
                 q5: {
                     q: 'Do you serve businesses in Palmira, Cali and other cities?',
-                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online.'
                 }
             },
             cta: {
@@ -1718,7 +1720,7 @@ const translations = {
                 },
                 q5: {
                     q: 'Do you serve businesses in Palmira, Cali and other cities?',
-                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.'
+                    a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online.'
                 }
             },
             cta: {
@@ -1773,7 +1775,7 @@ const translations = {
                 q2: { q: 'Can it hand the conversation over to a person?', a: 'Yes. We define with you when the chatbot should pass the conversation to someone on your team.' },
                 q3: { q: 'Does it work on my website and on WhatsApp?', a: 'Yes. It can serve customers on your website, WhatsApp, Telegram and other channels.' },
                 q4: { q: 'What do I need to get started?', a: 'The questions your customers ask most, their answers and the WhatsApp number you will use. With that we define the first version.' },
-                q5: { q: 'Do you serve businesses in Palmira, Cali and other cities?', a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online. We do not have a walk-in office.' }
+                q5: { q: 'Do you serve businesses in Palmira, Cali and other cities?', a: 'Yes. We are based in Palmira, Valle del Cauca, and serve businesses in Cali and any other city in Colombia online.' }
             },
             cta: {
                 title: 'Ready to Automate Your Customer Service?',
@@ -1795,6 +1797,7 @@ const translations = {
             langNote: 'This article is available in Spanish only.',
             section: { title: 'Guides to help you decide', desc: 'Prices, comparisons and questions worth asking before you hire', all: 'See all articles' },
             ctas: {
+                screen: { title: 'C', desc: 'o', btn: 'n' },
                 web: { title: 'Need a website for your business?', desc: 'Monthly plans from $99.900 COP, including design, hosting, SSL certificate and support.', btn: 'See plans' },
                 app: { title: 'Have an idea for an app?', desc: 'Tell us what task it should solve. We define the scope with you and quote it in Colombian pesos.', btn: 'See the service' },
                 custom: { title: 'Does a process in your company need order?', desc: 'We review it with you and suggest where to start, in stages.', btn: 'See the service' },
@@ -1955,7 +1958,7 @@ const translations = {
             }
         },
         mipantalla: {
-            pagetitle: 'Advertising Screen Software | miPantalla - PalmiSoft',
+            pagetitle: 'Advertising Screens and Digital Menus on TV | miPantalla',
             crumb: 'miPantalla',
             hero: {
                 title: "Software to manage your business's advertising screens",
@@ -2033,6 +2036,7 @@ const translations = {
                 q7: { q: 'How much does miPantalla cost?', a: 'Write to us through the contact form and we will share the available plans based on how many screens your business has. You can also request a no-commitment demo.' },
                 q8: { q: 'Does miPantalla work in my city?', a: 'Yes. miPantalla is managed from the cloud, so it works in any city in Colombia where your screen has an internet connection: Palmira, Cali, Bogotá, Medellín, Barranquilla or wherever your business is.' }
             },
+            blogSection: { title: 'Learn more about advertising screens', desc: 'Guides to use the TV in your business and sell more on site' },
             cta: {
                 title: 'Ready to Switch On Your Ads?',
                 desc: 'Request a miPantalla demo and we will help you set up your first screen',
