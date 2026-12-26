@@ -777,7 +777,7 @@ const translations = {
             langNote: '',
             section: { title: 'Guías para decidir mejor', desc: 'Precios, comparaciones y preguntas que conviene hacer antes de contratar', all: 'Ver todos los artículos' },
             ctas: {
-                screen: { title: '¿', desc: 'Q', btn: 'u' },
+                screen: { title: '¿Quieres anunciar en el televisor de tu negocio?', desc: 'Con miPantalla subes imágenes y videos, programas los horarios y publicas desde la nube.', btn: 'Conocer miPantalla' },
                 web: { title: '¿Necesitas una página web para tu negocio?', desc: 'Planes con pago mensual desde $99.900, con diseño, alojamiento, certificado SSL y soporte.', btn: 'Ver planes' },
                 app: { title: '¿Tienes una idea para una app?', desc: 'Cuéntanos qué tarea debe resolver. Definimos el alcance contigo y te cotizamos en pesos.', btn: 'Conocer el servicio' },
                 custom: { title: '¿Un proceso de tu empresa necesita orden?', desc: 'Lo revisamos contigo y te proponemos por dónde empezar, por etapas.', btn: 'Conocer el servicio' },
@@ -1797,7 +1797,7 @@ const translations = {
             langNote: 'This article is available in Spanish only.',
             section: { title: 'Guides to help you decide', desc: 'Prices, comparisons and questions worth asking before you hire', all: 'See all articles' },
             ctas: {
-                screen: { title: 'C', desc: 'o', btn: 'n' },
+                screen: { title: 'Want to advertise on the TV in your business?', desc: 'With miPantalla you upload images and videos, schedule them and publish from the cloud.', btn: 'Discover miPantalla' },
                 web: { title: 'Need a website for your business?', desc: 'Monthly plans from $99.900 COP, including design, hosting, SSL certificate and support.', btn: 'See plans' },
                 app: { title: 'Have an idea for an app?', desc: 'Tell us what task it should solve. We define the scope with you and quote it in Colombian pesos.', btn: 'See the service' },
                 custom: { title: 'Does a process in your company need order?', desc: 'We review it with you and suggest where to start, in stages.', btn: 'See the service' },
